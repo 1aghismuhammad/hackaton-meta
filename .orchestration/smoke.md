@@ -1,1 +1,0 @@
-Ticket HM-SMOKE-01. Transport test only. Within 90 seconds read this ticket, create only `.orchestration/smoke-result.md` containing `HM-SMOKE-01 | AGY | READY` and your working directory. No other changes or delegation. Return HM-SMOKE-01 DONE in your own pane then idle. Coordinator is monitoring this pane; do not send input to another process.

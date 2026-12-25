@@ -20,12 +20,12 @@ Untuk dua teratas, bandingkan akses responden 48 jam, beban regulasi, kebutuhan 
 ### Catatan keputusan
 
 - Nilai per anggota: brand | aspek | nilai | bukti | alasan | keraguan
-- Finalis A/B dan argumen terkuat menentang masing-masing: **MyRepublic** (platform bersih, tetapi tanpa baseline numerik di brief) vs **SIMinvest** (funnel & CAC paling terukur, tetapi vertikal Finance dikecualikan pada native MBA dan ada risiko scam WA). Rincian banding di `.orchestration/HM05-compare-ideas.md`.
+- Finalis A/B dan argumen terkuat menentang masing-masing: **MyRepublic** (platform bersih, tetapi tanpa baseline numerik di brief) vs **SIMinvest** (funnel & CAC paling terukur, tetapi vertikal Finance dikecualikan pada native MBA dan ada risiko scam WA). *(Arsip kartu banding pra-seleksi tersimpan di git commit `8bc3c39`.)*
 - Pilihan tim + alasan + waktu + konfirmasi pengiriman: **SIMinvest (`P01 h.15`)** — dipilih tim **DC4C** (`SMH26-GZNX47`, **Universitas Negeri Semarang**) pada 16 Des 2026 karena funnel & CAC paling terukur dan cocok dengan 6-stage loop.
 - Assignment resmi + sumber: **SIMinvest (`P01 h.15`)** — broadcast konfirmasi panitia **17 Des 2026 pukul 07.51 WIB** untuk Tim **`DC4C`** (`SMH26-GZNX47`, **Universitas Negeri Semarang**), tenggat proposal **31 Des 2026 23.59 WIB** (kuota lolos Top 24: **4 tim per use case**, `E28`).
 - Pembagian riset internal tim (keputusan rapat 23 Des 2026 menuju review Jumat ~19.00 WIB): **3 problem sisi SIMinvest/pengguna** + **2 problem sisi Meta/kanal**, disatukan dalam proposal **`SIMinvest Buddy`** dengan arsitektur dua jalur & pagar kepatuhan (Meta Zero-PII, POJK 8/2023, 5/2019, 22/2023, UU PDP 27/2022).
 
-### Pertanyaan mentor sebelum keputusan
+### Pertanyaan mentor sebelum keputusan *(Status: Terjawab sebagian via `E19`–`E24`, `E28`; fase seleksi ditutup)*
 
 1. Apakah enam tahap wajib sama dalamnya untuk kasus after-sales? Apa definisi sukses yang dipakai brand dan periode baseline?
 2. Apakah MBA menerima event eksternal, memanggil backend, meneruskan konteks ke manusia dan mendukung deep link? Apa yang boleh disimulasikan?

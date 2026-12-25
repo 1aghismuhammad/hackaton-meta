@@ -15,8 +15,8 @@ Ini peta peran, bukan instalasi agen. OpenCode menyediakan general dan explore; 
 ## Alur kerja
 
 1. Sebelum memilih: riset pasar, perilaku, bisnis dan MBA berjalan paralel pada pertanyaan berbeda. Koordinator menggabungkan bukti untuk FR1. Jangan menjalankan tujuh sesi hanya untuk mengisi peran.
-2. Setelah assignment: usulan lima penanggung jawab setara: riset pengguna; pasar dan alternatif; KPI dan biaya; MBA dan risiko; narasi dan visual. Pilih sesuai akses, bukan jabatan. Tiap orang mendapat satu reviewer silang. Dihfansa mengoordinasikan keputusan tim.
+2. Assignment resmi terkunci: **SIMinvest (`P01 h.15`)**, solusi **`SIMinvest Buddy`**, **Tim `DC4C` (`SMH26-GZNX47`, Universitas Negeri Semarang)**. Lima penanggung jawab mengikuti split rapat tim **3 Problem SIMinvest + 2 Problem Meta/Kanal** (rincian di `reports/03-FIELD-KIT-TIM-SIMINVEST.md`). Tiap hasil mendapat satu reviewer silang. **Dhifansa** mengoordinasikan keputusan tim.
 3. Format tugas: ID, versi input, satu pertanyaan, sumber yang boleh dipakai, cakupan output, batas waktu, kriteria selesai. Hasil: jawaban | bukti dan lokasi | ketidakpastian | temuan kontra | tindakan berikut. Satu penulis per berkas.
 4. Editor membekukan versi; reviewer baru tanpa skor penulis menilai semua aspek. Koordinator memeriksa temuan, editor memperbaiki, reviewer memeriksa ulang. Hanya tim boleh menyetujui submission.
 
-Reader PDF/DOCX dan Markdown cukup sekarang. Spreadsheet untuk kalkulasi bila data tersedia. Kandidat skill lokal bila alur sudah diuji berulang: seleksi berbobot, audit klaim dan simulasi juri. Belum dibuat atau dipasang.
+Reader PDF/DOCX, Markdown, dan workbook `openpyxl` (`reports/siminvest_cac_sensitivity_model.xlsx`) aktif untuk fase finalisasi proposal (`proposal/`). Kandidat skill lokal tetap ditunda sampai kebutuhan berulang muncul.

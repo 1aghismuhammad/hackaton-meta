@@ -1,7 +1,7 @@
-# Paket 2 — Blueprint Solusi, Arsitektur Dual-Path, 4 Skrip WA & Model Dampak SIMinvest
+# Paket 2 — Blueprint Solusi, Arsitektur Dual-Path, 4 Skrip WA & Model Dampak (`SIMinvest Buddy`)
 
-**Nama Solusi:** **SIMinvest Trusted Recovery & First-Rp10k Concierge**  
-**Tanggal:** 25 Desember 2026 (WIB) • **Brand:** SIMinvest (`PT Sinarmas Sekuritas`, `P01 h.15`)  
+**Nama Solusi:** **`SIMinvest Buddy`** *(Upgrade Proaktif Out-of-App WA Resmi SiMona + Sinergi In-App SIMinvest)*  
+**Tanggal:** 25 Desember 2026 (WIB) • **Tim:** **`DC4C`** (`SMH26-GZNX47`, Universitas Negeri Semarang) • **Brand:** SIMinvest (`PT Sinarmas Sekuritas`, `P01 h.15`)  
 **Siap pakai untuk:** Proposal Makalah Halaman 1 (*Exec Summary*), 4 (*Strategic Solution*), 5 (*Persona & Journey*), 6 (*Technical Architecture*), 7 (*GTM & 6-Stage Loop*), 8 (*Business Impact*), dan 9 (*Pilot Plan*), serta bahan uji validasi ringan ke responden (`FR6`).
 
 ---
@@ -153,7 +153,7 @@ flowchart LR
 - **Cabang B — User mengetik `STOP` / `Berhenti` / `Jangan chat lagi`:**
   - **Bot (Instan & Hormat):**  
     > Baik, notifikasi WhatsApp SiMona untuk akun kamu sudah **dimatikan**. Kamu tetap bisa melanjutkan pendaftaran atau bertransaksi langsung di aplikasi **SIMinvest**. Jika suatu saat butuh bantuan, ketik `MULAI` atau hubungi `(021) 150 555`.
-  - **Aksi sistem:** Set `opt_in_status = false`, hentikan seluruh antrean template proaktif seketika.
+  - **Aksi sistem:** Set `opt_in_status = false`, hentikan seluruh antrean template proaktif seketika (**kepatuhan UU PDP — UU No. 27 Tahun 2022, `E29`**).
 
 ---
 
