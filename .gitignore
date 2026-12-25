@@ -1,0 +1,31 @@
+# Office temporary & lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets & PII-risk files (BR2)
+.env
+.env.*
+*.pem
+*.key
+auth.json
+state.db
+chat.txt
+*Admission*.zip
+*DC4C*.zip
+*responden_raw*

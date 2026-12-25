@@ -1,0 +1,4 @@
+HM02 local smoke test only. All paths relative to .orchestration/. No delegation, no external actions, no changes outside your output. Each step max 90s. Finish by printing HM02-<role> DONE and idle. Output must include role and STOPPED.
+PLAN (Claude): Write HM02-plan.md with one sentence specifying how to check that smoke-result.md has the correct marker HM-SMOKE-01 | AGY | READY and exact cwd. Don't perform check.
+EXEC (agy): Follow HM02-plan.md. Write HM02-exec.md with marker, cwd, verdict and evidence.
+REVIEW (Claude): Read only the plan, original smoke-result.md and frozen HM02-exec.md. Write HM02-review.md with PASS or REVISE and one reason. This is a noncritical transport test.

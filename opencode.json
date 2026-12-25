@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "orchestrator": {
+      "mode": "primary",
+      "description": "Hackathon only: coordinate native Claude Code and agy via Herdr",
+      "model": "9router/Ngoding",
+      "prompt": "Use the project .orchestration/ROUTING.md protocol. When selected, activate coordination for this chat only. Read AGENTS.md. Respect the user's off switch. Never delegate via native subagents or other transports."
+    }
+  }
+}
