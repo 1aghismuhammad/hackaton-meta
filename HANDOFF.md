@@ -25,7 +25,7 @@ Checkpoint diperbarui **27 Des 2026, WIB** (**4 hari tersisa** menuju batas resm
 - **Sumber asli (jangan diubah):** `Screenshot 2026-12-14 151520.pdf` (`P01`), `Ringkasan_ Martech Hackathon (1ENGAGE × Meta).docx` (`W01`).
 - **Aturan & orkestrasi:** `AGENTS.md`, `DESIGN.md`, `opencode.json`, `.orchestration/ROUTING.md`, `.gitignore`.
 - **Dokumen kerja (`docs/`):** `00-analisis-referensi.md`, `01-PRD.md` (`v0.2`), `02-ARCHITECTURE.md`, `03-TOOLING-PLUGIN-MCP.md`, `04-SELEKSI.md`, `05-BUKTI.md` (`E01`–`E29`), `06-RENCANA-PROPOSAL.md` (sprint 25–31 Des).
-- **Paket riset, blueprint & kalkulasi (`reports/`):** `01-PAKET1-RISET-KANONIK-DAN-VOC.md`, `02-PAKET2-BLUEPRINT-SOLUSI-SKRIP-DAN-DAMPAK.md`, `03-FIELD-KIT-TIM-SIMINVEST.md`, `siminvest_cac_sensitivity_model.xlsx`.
+- **Paket riset, blueprint & kalkulasi (`reports/`):** `01-PAKET1-RISET-KANONIK-DAN-VOC.md`, `02-PAKET2-BLUEPRINT-SOLUSI-SKRIP-DAN-DAMPAK.md`, `03-FIELD-KIT-TIM-SIMINVEST.md`, `siminvest_cac_sensitivity_model.xlsx`, `04-SETOR-ORANG2-AI-TEKNOLOGI-ARSITEKTUR.md` (+ `.docx` & diagram `orang2-arsitektur-dual-path.png`).
 - **Naskah proposal (`proposal/`):** `OUTLINE.md`, `PROPOSAL-SIMINVEST-BUDDY.md`, `SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`.
 
 *(File tidak relevan/usang seperti `Review Artikel.docx`, `HM05-*.docx`, `make_hm05_docx.py`, `research_notes/` kosong, dan log tiket `.orchestration/HM02`–`HM05` sudah dibersihkan dari working tree; semuanya tetap bisa dipulihkan dari git commit `8bc3c39` bila perlu).*
