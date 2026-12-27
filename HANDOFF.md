@@ -1,6 +1,6 @@
 # Handoff — Martech Hackathon 1ENGAGE × Meta (`SIMinvest Buddy`)
 
-Checkpoint diperbarui **25 Des 2026, WIB**. Root: `D:/Hermes-database/project-otak/hackaton-meta`. Branch git lokal: **`main`** (arsip file pra-seleksi & `HM02`–`HM05` tersimpan di initial commit **`8bc3c39`**).
+Checkpoint diperbarui **27 Des 2026, WIB** (**4 hari tersisa** menuju batas resmi **31 Des 2026, 23.59 WIB**). Root: `D:/Hermes-database/project-otak/hackaton-meta`. Branch git lokal: **`main`** (sinkron dengan `origin/main` di commit **`20398d0`**; arsip file pra-seleksi & `HM02`–`HM05` tersimpan di initial commit **`8bc3c39`**).
 
 ## Identitas resmi & status kompetisi
 
@@ -37,3 +37,7 @@ Checkpoint diperbarui **25 Des 2026, WIB**. Root: `D:/Hermes-database/project-ot
 3. Gabungkan temuan lapangan & lengkapi nama lengkap 5 anggota di Cover `proposal/SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`, cek jumlah halaman render aktual (**tepat 8–10 halaman isi**, target 9), lalu **freeze `v1`**.
 4. Lakukan review independen terhadap rubrik `P01 h.25` (maks. 2 revisi).
 5. Ekspor PDF final **`SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest.pdf`** (≤10 MB, 0 PII), pastikan seluruh 5 anggota memahami isi untuk *Live Q&A* (`E28`), kirim ke portal, dan simpan tanda terima.
+
+## Cara lanjut di sesi baru
+
+Baca `HANDOFF.md` dan `docs/01-PRD.md`, lalu masukkan data lapangan Tim DC4C (`R01–R05`, audit app/tes WA SiMona, 50 ulasan bintang 1–3, mini-survei, & catatan 2 rekaman mentorship) beserta nama lengkap 5 anggota ke `[SLOT DATA LAPANGAN]` di `proposal/PROPOSAL-SIMINVEST-BUDDY.md` (plus *regenerate* `.docx` A4). Setelah itu, *freeze `v1`* dan jalankan review independen memakai rubrik `P01 h.25` sebelum ekspor PDF final.
