@@ -12,17 +12,17 @@ Sudah selesai di workspace:
 - Model Excel CAC dinamis (`reports/siminvest_cac_sensitivity_model.xlsx`) & *Field Kit* tim (`reports/03-FIELD-KIT-TIM-SIMINVEST.md`).
 - Naskah master 9 halaman + Appendix (`proposal/PROPOSAL-SIMINVEST-BUDDY.md`) & draf Word A4 (`proposal/SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`).
 
-## 2. Pembagian 5 Anggota (`3 Problem SIMinvest + 2 Problem Meta/Kanal`)
+## 2. Pembagian 5 Anggota (Selaras `proposal/pembagian proposal.md` & `Field Kit`)
 
-Rincian operasional & template siap copy ada di `reports/03-FIELD-KIT-TIM-SIMINVEST.md`:
+Rincian poin bab ada di `proposal/pembagian proposal.md` dan panduan operasional lapangan di `reports/03-FIELD-KIT-TIM-SIMINVEST.md`:
 
-| Peran | Fokus Riset & Output | Target Bukti |
+| Anggota & Peran | Kepemilikan Bab Proposal (`P01 h.24`) | Fokus Riset Lapangan & Verifikasi |
 |---|---|---|
-| Anggota 1 | Problem SIMinvest #1: KYC & Data Quality | Audit alur e-KYC app SIMinvest + koding 50 ulasan bintang 1–3 |
-| Anggota 2 | Problem SIMinvest #2: 41% Approved Pasif | Wawancara netral `R01–R05` + sebar Google Form 5 pertanyaan anonim |
-| Anggota 3 | Problem SIMinvest #3: Discovery, `SimGoal` & Scam WA | Audit fitur Rp10rb/`SimGoal`/`Morning Call` + bukti peringatan scam + uji `FR6` |
-| Anggota 4 | Problem Meta/Kanal #1: *Out-of-App vs In-App* | Tes live 3 prompt ke WA SiMona (`0887 5050 700`) + benchmark kompetitor |
-| Anggota 5 | Problem Meta/Kanal #2: Re-engagement, Kepatuhan & Editor | Tonton 2 rekaman mentorship (`E24`), cek visual *rate card* Meta Pricing, susun versi final `.docx` → PDF |
+| **1. Dhifansa** — Business Strategy & Project Lead *(Koordinator)* | Cover, Bab 1, `2.1`, `2.2 (M1)`, `3.1`, `7.4` | Audit alur e-KYC app SIMinvest + koding 50 ulasan bintang 1–3 (`Appendix B.1–B.2`) |
+| **2. Aghis** — AI, Technology & System Development | `3.2`, `5.1`–`5.3`, `6.2 (teknis)`, `7.3 (risiko teknis/AI)`, `Appendix D (DB)` | Tes live 3 prompt ke WA SiMona (`0887 5050 700`) + benchmark teknis kompetitor (`Appendix B.1`) |
+| **3. Ghani** — Product Research & UX Design | `2.2 (M2–M3 & data lapangan)`, `4.1`–`4.3`, `Appendix B` & `C` | Wawancara netral `R01–R05`, Google Form 5 pertanyaan anonim, & uji skrip statis `FR6` |
+| **4. Raja** — Marketing, Customer Engagement & GTM | `2.2 (M4–M5)`, `6.1`, `6.2 (adopsi & GTM)`, `7.3 (risiko adopsi)` | Audit visibilitas fitur pemula (`SimGoal`, `Morning Call`), bukti peringatan scam WA, & 2 rekaman mentorship (`E24`) |
+| **5. Rafa** — Business Analyst & Financial Strategy | Bab 1 *(metrik)*, `2.3`, `7.1`–`7.3 (KPI, CAC & RCT)`, `Appendix A` & `D (Excel)` | Cek visual *rate card* IDR Meta Pricing (`E13`) + PDF resmi KSEI/OJK/UU PDP (`E16–E17, E25, E29`) |
 
 ## 3. Jadwal Sprint Harian (25–31 Des 2026 WIB)
 

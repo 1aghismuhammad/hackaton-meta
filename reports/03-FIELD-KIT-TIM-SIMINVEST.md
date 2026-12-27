@@ -12,11 +12,11 @@
 
 > Guys, draf proposal **`SIMinvest Buddy`** (`SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`) & model Excel CAC sudah gw selaraskan sama keputusan rapat kita (tenggat **31 Des 23.59 WIB**, kuota lolos cuma **4 tim** di SIMinvest!). Yuk bagi sesuai kesepakatan **"3 Problem SIMinvest + 2 Problem Meta/Kanal"** buat review Jumat malam (~19.00 WIB):
 >
-> • **Anggota 1 — Problem SIMinvest #1 (KYC & Data Quality):** Instal & audit alur registrasi/e-KYC app SIMinvest (jumlah layar, instruksi foto KTP, opsi opt-in WA) + koding 50 ulasan bintang 1–3 terbaru terkait KYC/RDN. (Panduan §4.1 & §5)
-> • **Anggota 2 — Problem SIMinvest #2 (41% Approved Pasif & *Analysis Paralysis*):** Wawancara netral 3–5 pemula (10 mnt/orang, tanpa nama/HP) + sebar Google Form 5 pertanyaan anonim ke grup kampus. (Panduan §2 & §3)
-> • **Anggota 3 — Problem SIMinvest #3 (Discovery Friction, `SimGoal` Rp10rb, & Isu Scam WA):** Cek letak fitur `SimGoal`, `SimCash`, `SimPlan`, `Morning Call`, & tarif fee terbaru di app + simpan 1 bukti resmi peringatan grup WA palsu + tes baca Skenario 1–2 (`FR6`) ke responden. (Panduan §2 & §4.1)
-> • **Anggota 4 — Problem Meta/Kanal #1 (*Out-of-App vs In-App Disconnect*):** Tes live 3 prompt ke WA resmi SiMona (`0887 5050 700`) + catat perbandingan cepat *onboarding* Bibit/Stockbit/Ajaib untuk bukti *Before vs After*. (Panduan §4.2)
-> • **Anggota 5 — Problem Meta/Kanal #2 (Re-engagement, Kepatuhan & Editor Final):** Tonton cepat 15 mnt 2 rekaman mentorship + cek visual rate card IDR Meta Pricing + rapikan & isi slot `[DATA LAPANGAN]` di `proposal/SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx` (cek juga nama lengkap 5 anggota di Cover & konfirmasi apakah video *tie-breaker* masih dibuka). (Panduan §6)
+> • **1. Dhifansa (Business Strategy & Lead — Problem SIMinvest #1: KYC & Data Quality):** Instal & audit alur registrasi/e-KYC app SIMinvest (jumlah layar, instruksi foto KTP, opsi opt-in WA) + koding 50 ulasan bintang 1–3 terbaru terkait KYC/RDN. (Panduan §4.1 & §5)
+> • **2. Aghis (AI & System Dev — Problem Meta/Kanal #1: *Out-of-App vs In-App Disconnect*):** Tes live 3 prompt ke WA resmi SiMona (`0887 5050 700`) + catat perbandingan cepat *onboarding* Bibit/Stockbit/Ajaib untuk bukti *Before vs After*. (Panduan §4.2)
+> • **3. Ghani (Product Research & UX — Problem SIMinvest #2: 41% Approved Pasif & Uji UX `FR6`):** Wawancara netral 3–5 pemula (10 mnt/orang, tanpa nama/HP), uji baca Skenario 1–2 (`FR6`), + sebar Google Form 5 pertanyaan anonim ke grup kampus. (Panduan §2 & §3)
+> • **4. Raja (Marketing, Engagement & GTM — Problem SIMinvest #3 & Kanal #2: Discovery `SimGoal`, Scam WA & Engagement):** Cek letak fitur `SimGoal`, `SimCash`, `SimPlan`, `Morning Call` di app + simpan 1 bukti resmi peringatan grup WA palsu + tonton cepat 15 mnt 2 rekaman mentorship (`E24`). (Panduan §4.1 & §6)
+> • **5. Rafa (Business Analyst & Financial — Validasi Pasar, Tarif & Referensi):** Cek tarif fee terbaru di app + cek visual *rate card* IDR Meta Pricing (`E13`) + verifikasi PDF statistik KSEI/SNLIK/APJII & pasal OJK/UU PDP (`E16–E17, E25, E29`). (Panduan §4.1 & §6)
 >
 > Blur penuh semua data pribadi pada screenshot! Format setor: ringkasan anonim + catatan sebelum review Jumat jam 19.00 WIB. Gas DC4C!
 

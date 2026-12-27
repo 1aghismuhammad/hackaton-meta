@@ -19,11 +19,11 @@
 | **Tanggal Pengumpulan** | `[ISI TANGGAL SUBMIT — Batas Resmi: 31 Desember 2026, 23.59 WIB]` |
 
 **Susunan Anggota Tim (Lengkapi Nama Lengkap Sebelum Ekspor PDF):**
-1. `[Nama Lengkap Anggota 1]` — Business Strategist & Team Lead *(Problem SIMinvest #1: KYC & Data Quality)*
-2. `[Nama Lengkap Anggota 2]` — Product & UX Researcher *(Problem SIMinvest #2: 41% Approved Pasif)*
-3. `[Nama Lengkap Anggota 3]` — Market & Compliance Researcher *(Problem SIMinvest #3: Discovery & Anti-Scam)*
-4. `[Nama Lengkap Anggota 4]` — AI & Technical Architect *(Problem Meta/Kanal #1: Out-of-App vs In-App)*
-5. `[Nama Lengkap Anggota 5]` — Marketing, GTM & Proposal Editor *(Problem Meta/Kanal #2: Re-Engagement & KPI)*
+1. `[Nama Lengkap — Dhifansa]` — Business Strategy & Project Lead *(Koordinator; Funnel & KYC Rescue)*
+2. `[Nama Lengkap — Aghis]` — AI, Technology & System Development *(Arsitektur Dual-Path, Sinergi SiMona & Kepatuhan AI)*
+3. `[Nama Lengkap — Ghani]` — Product Research & UX Design *(Riset Pengguna, Persona, User Journey & Skrip WA)*
+4. `[Nama Lengkap — Raja]` — Marketing, Customer Engagement & GTM *(6-Stage Engagement Loop, CTWA & Strategi Adopsi)*
+5. `[Nama Lengkap — Rafa]` — Business Analyst & Financial Strategy *(Market Sizing, Model Sensitivitas CAC & Kerangka KPI)*
 
 *Catatan integritas: Halaman Cover ini dan Bagian 8 (Appendix) berada di luar hitungan 9 halaman isi utama (`P01 h.24`). Seluruh angka internal brief dilabeli `[Brief]`, verifikasi halaman sumber primer `[Fakta-V]`, ringkasan sekunder `[Eksternal-Snippet]`, dan perhitungan parametrik `[Simulasi]`.*
 
