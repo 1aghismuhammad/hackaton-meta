@@ -12,11 +12,11 @@
 
 > Guys, biar pas digabung nggak tabrakan, **kita sepakati pakai struktur resmi panitia `P01 h.24` (Bab 1–7 + Bab 8 Appendix)** — kerjaan tiap orang tetap sama, cuma nomor babnya dirapihin (`7.1–7.2` → `6.2`/`7.3`, `8.1–8.3` → `7.1–7.3`, `9.1–9.2` → `7.4`). Tenggat **31 Des 23.59 WIB** (kuota lolos cuma **4 tim** di SIMinvest!).
 >
-> • **Orang 1 — *Business Strategy & Lead* (`1.1–1.3`, `2.1`, `3.1`, `7.4`):** Koordinasi akhir, **isi nama lengkap 5 anggota di Cover** `proposal/PROPOSAL-SIMINVEST-BUDDY.md`, kunci narasi bisnis & CTA.
-> • **Orang 2 — *AI, Tech & System Dev* (`3.2–3.3`, `5.1–5.3`, `6.2`, `7.3`, `App D`):** Arsitektur *Dual-Path*, 5 pagar kepatuhan, risiko teknis & skema *dummy* Zero-PII *(Phase 1 belum coding bot jadi!)*.
-> • **Orang 3 — *Product Research & UX* (`2.2 M1–M3`, `3.1`, `4.1–4.3`, `App B–C`):** Kejar data lapangan sebelum *freeze v1* besok (**28 Des**): wawancara netral `R01–R05` + tes `FR6`, Google Form anonim, audit app SIMinvest & koding 50 ulasan bintang 1–3. (Panduan §2–§5)
-> • **Orang 4 — *Marketing, Engagement & GTM* (`2.2 M4–M5`, `3.1`, `6.1–6.2`, `7.3`):** Tes live 3 prompt ke WA resmi SiMona (`0887 5050 700`) + benchmark kompetitor & rapikan alur CTWA 6-stage loop. (Panduan §4.2)
-> • **Orang 5 — *Business Analyst & Finance* (`2.3`, `1.3`, `7.1–7.3`, `App A & D`):** Pakai workbook dinamis `reports/siminvest_cac_sensitivity_model.xlsx` (jangan pakai tebakan `~8%/15%/22%`!), cek visual *rate card* IDR Meta Pricing, PDF KSEI/OJK & tonton 2 rekaman mentorship. (Panduan §6)
+> • **1. Dhifansa — *Business Strategy & Lead* (`Cover`, Bab 1, `2.1`, `2.2 M1`, `3.1`, `7.4`):** Koordinasi akhir, **isi nama lengkap 5 anggota di Cover**, plus instal & audit alur registrasi/e-KYC app SIMinvest (jumlah layar, instruksi foto KTP, opsi opt-in WA) + koding 50 ulasan bintang 1–3 terbaru terkait KYC/RDN. (Panduan §4.1 & §5)
+> • **2. Aghis — *AI, Tech & System Dev* (`3.2–3.3`, `5.1–5.3`, `6.2`, `7.3`, `App D`):** Arsitektur *Dual-Path*, 5 pagar kepatuhan, skema *dummy* Zero-PII *(Phase 1 belum coding bot jadi!)*, plus tes live 3 prompt ke WA resmi SiMona (`0887 5050 700`) & perbandingan cepat *onboarding* Bibit/Stockbit/Ajaib untuk bukti *Before vs After*. (Panduan §4.2)
+> • **3. Ghani — *Product Research & UX* (`2.2 M2–M3`, `4.1–4.3`, `App B–C`):** Wawancara netral 3–5 pemula (`R01–R05`, 10 mnt/orang, tanpa nama/HP), uji baca Skenario 1–2 (`FR6`), + sebar Google Form 5 pertanyaan anonim ke grup kampus. (Panduan §2 & §3)
+> • **4. Raja — *Marketing, Engagement & GTM* (`2.2 M4–M5`, `6.1–6.2`, `7.3`):** Cek letak fitur `SimGoal`, `SimCash`, `SimPlan`, `Morning Call` di app + simpan 1 bukti resmi peringatan grup WA palsu + tonton cepat 15 mnt 2 rekaman mentorship (`E24`) & rapikan 6-stage CTWA loop. (Panduan §4.1 & §6)
+> • **5. Rafa — *Business Analyst & Financial* (`1.3`, `2.3`, `7.1–7.3`, `App A & D`):** Pakai workbook dinamis `reports/siminvest_cac_sensitivity_model.xlsx` (jangan pakai tebakan `~8%/15%/22%`!), cek tarif fee terbaru di app, cek visual *rate card* IDR Meta Pricing (`E13`), & verifikasi PDF statistik KSEI/SNLIK/APJII + pasal OJK/UU PDP (`E16–E17, E25, E29`). (Panduan §4.1 & §6)
 >
 > Blur penuh semua data pribadi pada screenshot! Setor ringkasan anonim sebelum *freeze v1* besok (28 Des). Gas DC4C!
 
