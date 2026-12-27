@@ -99,7 +99,7 @@ Kompetitor utama mengelola pemulihan KYC dan aktivasi secara kuat di dalam aplik
 
 ## 3.1 Konsep & *Value Proposition*
 
-**`SIMinvest Buddy` mengubah kanal WhatsApp resmi menjadi pendamping aktif tiga pilar dari gagal KYC hingga transaksi pertama Rp10.000—tanpa melanggar batas PII maupun nasihat efek OJK.** Dibanding template WA statis biasa (uji BR3), nilai tambah nyata AI terletak pada jawaban *edge case* tak terstruktur, triage adaptif 41% pengguna pasif, memori konteks lintas hari (H+0 → H+2), serta penyaringan DLP/OJK atas pesan ketikan bebas.
+**`SIMinvest Buddy` bukan *"SiMona kedua"*, melainkan pendamping *out-of-app* di WhatsApp yang mengarahkan pengguna ke aset resmi SIMinvest** (`SimGoal`, `SimInvest Lab`, *Help Center*, serta fitur edukasi seperti *Virtual Trading* *[perlu audit app]*)—bukan membuat produk investasi baru. Empat sifat intinya: **kontekstual** (dipicu status KYC/RDN), **personal** (sesuai pilihan hambatan), **terhubung** (*webhook* & *deep-link*), dan **terukur** (terkait hasil & *opt-out*). Dibanding template WA statis (uji BR3), nilai tambah AI ada pada jawaban *edge case*, triage adaptif, memori lintas hari, dan filter DLP/OJK.
 
 ## 3.2 Fitur Utama Solusi
 
@@ -111,7 +111,7 @@ Kompetitor utama mengelola pemulihan KYC dan aktivasi secara kuat di dalam aplik
 
 | Dimensi | **`SIMinvest Buddy`** (*Out-of-App* WA) | Ekosistem & Asisten *In-App* SIMinvest |
 |---|---|---|
-| **Posisi Kanal** | Upgrade proaktif WA resmi **SiMona (`0887 5050 700`)** | Di dalam aplikasi SIMinvest (`SimGoal`, `SimCash`, `SimPlan`, `Stock Picks`, *In-App Assistant*) |
+| **Posisi Kanal** | Upgrade proaktif WA resmi **SiMona (`0887 5050 700`)** | Di dalam aplikasi SIMinvest (`SimGoal`, `SimCash`, `SimPlan`, `Stock Picks`, *In-App Assistant* — *detail kapabilitas asisten in-app diverifikasi saat audit lapangan*) |
 | **Peran Utama** | Menjangkau *drop-off* luar aplikasi, pemulihan KYC, triage aktivasi, *re-engagement* | Unggah e-KYC terenkripsi, manajemen portofolio, analisis ahli & eksekusi order ber-PIN |
 | **Penghubung** | *Webhook* status + **1-tap *deep-link*** berkonteks | Konfirmasi hasil (`kyc_approved`, `first_trade`) kembali ke WA |
 
@@ -119,29 +119,30 @@ Kompetitor utama mengelola pemulihan KYC dan aktivasi secara kuat di dalam aplik
 
 # 4. Target Persona & User Journey Blueprint
 
-## 4.1 Target Persona Utama (Hipotesis Berdasar Brief `[Brief]`, Validasi Field Kit)
+## 4.1 Kelompok Prioritas, Persona & Prinsip Desain UX `[Brief]`
 
-- **Persona:** **Raka, 23 tahun** — *Mahasiswa tingkat akhir / pekerja muda (First-Time Investor, Gen Z)*, pengguna aktif WhatsApp harian yang tertarik berinvestasi lewat iklan media sosial dengan modal kecil.
-- **Tujuan (*Goals*):** Membuka akun di platform resmi OJK, memahami langkah awal tanpa istilah rumit, dan mencoba investasi pertama terjangkau (Rp10.000–Rp100.000).
-- **Hambatan (*Pain Points*):** Menyerah ketika verifikasi e-KTP/rekening bank ditolak tanpa penjelasan jelas; bingung cara *top-up* RDN dan arti istilah *lot* / `T+2`; takut kehilangan uang pada saham volatil; serta waspada terhadap grup WA penipuan investasi (`E14`, `E27`).
-- **`[SLOT KUTIPAN ANONIM — PIC: Orang 3 (R01–R05)]`:** *Sisipkan 1–2 kutipan nyata responden terkait momen berhenti saat KYC atau alasan menunda transaksi pertama.*
+**Tiga kelompok pengguna** (rincian Appendix B.5): **(1) Tertahan/Gagal KYC** (*Prioritas MVP*), **(2) Approved Belum Bertransaksi** (*Prioritas MVP*, diwakili persona **Raka, 23 th** — *Gen Z First-Time Saver*: ingin mulai Rp10rb–Rp100rb di platform OJK, terhambat *loss aversion*, istilah *lot*/`T+2`, & curiga scam WA), serta **(3) Investor Butuh Bantuan Lanjutan** (*Tahap Lanjutan*).
 
-## 4.2 Alur Perjalanan End-to-End di WhatsApp (`User Journey Blueprint`)
+**Prinsip Desain UX:** (a) jadikan status sistem sebagai konteks namun konfirmasi kebutuhan ke pengguna; (b) **jangan menyimpulkan kemampuan finansial/profil risiko hanya dari perilaku pasif**; (c) selalu sediakan opsi *"Belum sekarang"*, *"Lihat panduan"*, dan *"Hubungi petugas"*.
 
-| Langkah | Kejadian / *Trigger* | Respons `SIMinvest Buddy` (WA) | Tindakan Pengguna | Hasil Sistem |
+- **`[SLOT KUTIPAN ANONIM — PIC: Orang 3 (R01–R05)]`:** *Sisipkan 1–2 kutipan nyata terkait KYC atau transaksi pertama.*
+
+## 4.2 Alur Perjalanan End-to-End di WhatsApp
+
+| # | *Trigger* | Respons `SIMinvest Buddy` (WA) | Aksi User | Output |
 |---:|---|---|---|---|
-| 1 | Klik iklan IG/FB (CTWA) / Opt-in app | Sapaan resmi + Kode Sesi `#4829` + info legalitas OJK & modal Rp10rb | Memilih lanjut daftar / centang *opt-in* | `opt_in = true`, `session_matched` |
-| 2 | `kyc_rejected` (`ERR_KTP_GLARE` / `ERR_BANK_*`) | Penjelasan spesifik + Q&A *edge case* + filter DLP anti-NIK | Klik *deep-link* perbaikan di app SIMinvest | `kyc_resubmitted` → `rdn_active` |
-| 3 | `rdn_active`, `trade_count = 0` (H+1) | *WhatsApp Flow* 2 layar (hambatan, bank utama, nominal belajar) | Memilih opsi bank & nominal Rp10rb–Rp100rb | `preferred_bank` tersimpan |
-| 4 | Cabang *Bingung/Takut Rugi* | Panduan bank + **Opsi C** (`SimGoal` Rp10rb vs 1 lot LQ45) + edukasi `T+2` | Klik *deep-link* *top-up* RDN & beli `SimGoal` | `first_trade` tercatat |
-| 5 | Cabang *Belum Ada Dana* / `STOP` | *Payday Snooze* 1× tanggal gajian atau *opt-out* instan | Menentukan tanggal / ketik `STOP` | Nol pesan spam |
-| 6 | Gagal 2× / RDN *dormant* / risiko scam | Ringkasan konteks otomatis + tombol **1-tap WA Voice Call CS** | Menelepon CS gratis tanpa pulsa / Live Chat | Tiket eskalasi tertutup |
+| 1 | CTWA / *Opt-in* app | Sapaan + Kode Sesi `#4829` + info OJK & Rp10rb | *Opt-in* | `session_matched` |
+| 2 | `kyc_rejected` (`ERR_*`) | Alasan spesifik + Q&A *edge case* + filter DLP | *Deep-link* app | `rdn_active` |
+| 3 | `rdn_active`, `tx=0` (H+1) | *Flow* 2 layar: hambatan, bank, nominal | Pilih opsi | `preferred_bank` |
+| 4 | Bingung / Takut Rugi | Panduan bank + **Opsi C** (`SimGoal` Rp10rb) + `T+2` | Beli `SimGoal` | `first_trade` |
+| 5 | Belum Ada Dana / `STOP` | *Payday Snooze* 1× atau *opt-out* instan | Atur / `STOP` | Nol spam |
+| 6 | Gagal ≥2× / *dormant* | Ringkasan non-PII + **1-tap WA Voice Call CS** | Hubungi CS | Tiket tutup |
 
-## 4.3 Protokol Eskalasi 3 Lapis (*Seamless Human Handoff*)
+## 4.3 Eskalasi 3 Lapis (*Seamless Human Handoff*)
 
-- **Lapis 1 — AI WhatsApp (`SIMinvest Buddy`):** Menangani FAQ operasional, diagnosa kode error KYC, Q&A *edge case* non-PII, panduan *top-up* bank, mikro-edukasi (`lot`, `bid/offer`, `T+2`, RDPU), dan *Payday Snooze*.
-- **Lapis 2 — Aplikasi SIMinvest (*Deep-Link* Aman):** Seluruh aksi sensitif—unggah ulang e-KTP/selfie, penyalinan nomor RDN, pembacaan *Stock Picks* resmi, dan eksekusi order jual-beli ber-PIN—tetap 100% di aplikasi.
-- **Lapis 3 — Agen CS Manusia & *WhatsApp Voice Call* Bebas Pulsa:** Jika gagal validasi **≥2×**, muncul `ERR_BANK_DORMANT`, indikasi penipuan, emosi tinggi, atau pengguna meminta manusia, bot menghentikan otomasi, meneruskan ringkasan konteks (`Kode Sesi`, tahap, kode error—tanpa PII), dan menampilkan tombol **WA Voice Call CS gratis tanpa pulsa** (mengadaptasi pola 1ENGAGE `E24`) sebagai alternatif ramah Gen Z dibanding hotline berpulsa `(021) 150 555`.
+- **Lapis 1 — AI WA:** FAQ, diagnosa kode error KYC, *edge case* non-PII, panduan bank, edukasi `lot`/`T+2`/RDPU, *Payday Snooze*.
+- **Lapis 2 — App SIMinvest (*Deep-Link*):** Unggah e-KTP/selfie, salin nomor RDN, *Stock Picks*, & order ber-PIN.
+- **Lapis 3 — CS Manusia & *WA Voice Call* Gratis:** Pada gagal ≥2×, `ERR_BANK_DORMANT`, indikasi scam, atau permintaan user, bot mengirim ringkasan non-PII ke CS + tombol **1-tap WA Voice Call tanpa pulsa** (`E24`) menggantikan `(021) 150 555`.
 
 <!-- PAGE_BREAK -->
 
@@ -239,7 +240,7 @@ Evaluasi dampak bisnis (`E21`: menaikkan *revenue* atau menekan *cost* brand) wa
 
 ## 7.3 Kamus KPI, Desain Pilot RCT A/B 30 Hari & Matriks Risiko
 
-Evaluasi dilakukan secara terkontrol selama **30 hari** terhadap pengguna baru ber-*opt-in* yang diacak 50/50 ke **Lengan Kontrol (Non-AI: notifikasi/template WA statis + *deep-link*)** vs **Lengan Uji (`SIMinvest Buddy`)**.
+Evaluasi terkontrol **30 hari** mengacak pengguna ber-*opt-in* (50/50): **Kontrol (template WA statis + *deep-link*)** vs **Uji (`SIMinvest Buddy`)** untuk menguji **`H1–H4`** (Appendix B.5: alasan KYC spesifik, triage adaptif, rasa aman, & *delta* AI).
 
 | Kategori | KPI / Guardrail | Formula / Denominator Unik | Jendela | Kriteria Sukses / *Stop-Loss* |
 |---|---|---|---|---|
@@ -295,6 +296,31 @@ Evaluasi dilakukan secara terkontrol selama **30 hari** terhadap pengguna baru b
 - **B.2 Koding 50 Ulasan Bintang 1–3 Terbaru:** `K1_EKYC_GAGAL: __% | K2_RDN_LAMA_BANK: __% | K3_LOGIN_BUG_LAG: __% | K4_BINGUNG_TRANSAKSI: __% | K5_CS_TRUST_LAIN: __%` *(catat tanggal ambil & bias sampel keluhan).*
 - **B.3 Mini-Survei Google Form 5 Pertanyaan (`n = __`):** `[RINGKAS PROPORSI JAWABAN & METODE SAMPLING]`
 - **B.4 Log Wawancara Netral (`R01–R05`):** `[ID | Tanggal | Profil/Tahap | Peristiwa | Kutipan Inti | Implikasi Desain — termasuk temuan kontra]`
+
+### B.5 Pemetaan Nilai UX, 3 Skenario Profil & Hipotesis Uji (`H1–H4`) — Integrasi Orang 3
+
+**Tabel 3 Kelompok Pengguna & Skenario Profil:**
+
+| Kelompok / Profil | Latar Belakang & Tujuan | Hambatan Utama | Fokus Solusi | Prioritas |
+|---|---|---|---|---|
+| **Profil 1 — Tertahan/Gagal KYC** | Pemula pertama kali membuka akun; ingin verifikasi selesai. | Alasan penolakan kurang jelas, bingung perbaikan, ragu kanal luar app. | *KYC Rescue* + *deep-link* aman ke layar perbaikan. | **MVP** |
+| **Profil 2 — Approved Belum Transaksi** | Akun baru disetujui; ingin mulai investasi pertama dengan aman. | Bingung *top-up* RDN, takut rugi/bingung produk, belum siap dana. | *First-Transaction Guidance* (triage 3 cabang + `SimGoal` Rp10rb). | **MVP** |
+| **Profil 3 — Butuh Bantuan Lanjutan** | Investor yang sudah pernah transaksi & memantau portofolio. | Status transaksi belum jelas, kendala teknis, info fitur lanjutan. | Bantuan pasca-transaksi + eskalasi cepat ke CS. | Tahap Lanjutan |
+
+**Tabel Validasi Nilai Pengguna (`SIMinvest Buddy`):**
+
+| Kebutuhan Pengguna | Nilai `SIMinvest Buddy` | Cara Menguji Nilai |
+|---|---|---|
+| *"Saya tidak tahu alasan KYC gagal."* | Kode alasan spesifik, panduan koreksi, & *deep-link* ke aplikasi. | Apakah alasan & langkah perbaikan mudah dipahami? |
+| *"Akun disetujui, belum tahu mulai dari mana."* | Triage singkat: bingung RDN, risiko/produk, atau belum siap dana. | Apakah bantuan relevan dan tidak menekan? |
+| *"Saya ragu pesan WhatsApp ini resmi."* | Identitas resmi, Kode Sesi `#4829`, anti-scam reminder, & tautan resmi. | Apakah pengguna paham cara memverifikasi kanal? |
+| *"Masalah saya tidak selesai oleh bot."* | *Handover* ke CS dengan ringkasan konteks non-PII + *WA Voice Call*. | Apakah mudah minta manusia tanpa ulang cerita? |
+
+**Hipotesis Uji (`H1`–`H4`, diuji lewat `FR6` & Pilot RCT 30 Hari):**
+- **`H1`:** Panduan KYC dengan alasan spesifik lebih mudah diikuti dibanding notifikasi umum.
+- **`H2`:** Triage *approved-no-first-transaction* memberi bantuan lebih relevan dibanding pengingat seragam.
+- **`H3`:** Identitas kanal resmi, larangan berbagi data sensitif, dan *handover* manusia meningkatkan kejelasan serta rasa aman.
+- **`H4`:** Template statis mungkin cukup untuk masalah sederhana; nilai tambah AI harus dibuktikan pada percakapan bercabang.
 
 <!-- PAGE_BREAK -->
 
