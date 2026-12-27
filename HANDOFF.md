@@ -32,9 +32,11 @@ Checkpoint diperbarui **27 Des 2026, WIB** (**4 hari tersisa** menuju batas resm
 
 ## 5 tugas tersisa sebelum ekspor PDF (31 Des 2026, 23.59 WIB)
 
-1. Eksekusi `reports/03-FIELD-KIT-TIM-SIMINVEST.md` sesuai split tim **`3 Problem SIMinvest + 2 Problem Meta/Kanal`**: wawancara anonim `R01–R05`, Google Form 5 soal, audit app SIMinvest + 3 tes WA SiMona (`0887 5050 700`), dan koding 50 ulasan bintang 1–3 terbaru.
-2. Tonton cepat 15 menit 2 rekaman mentorship panitia (`E24`: `youtube.com/live/qoyQVbIXThk` & `youtube.com/live/DaB6yg1c94M` — ekstraksi otomatis sebelumnya terkena `RATE_LIMITED`) dan cek visual *rate card* IDR Meta Pricing (`E13`) + PDF resmi KSEI/OJK (`E16–E17, E25, E29`).
-3. Gabungkan temuan lapangan & lengkapi nama lengkap 5 anggota di Cover `proposal/SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`, cek jumlah halaman render aktual (**tepat 8–10 halaman isi**, target 9), lalu **freeze `v1`**.
+*(Pembagian peran resmi **`Orang 1–5` ↔ struktur `P01 h.24` (Bab 1–7 + 8 Appendix)** sudah disinkronkan di `proposal/OUTLINE.md`, `docs/06-RENCANA-PROPOSAL.md`, `proposal/PROPOSAL-SIMINVEST-BUDDY.md`, `reports/03-FIELD-KIT-TIM-SIMINVEST.md`, dan `docs/03-TOOLING-PLUGIN-MCP.md`.)*
+
+1. Eksekusi `reports/03-FIELD-KIT-TIM-SIMINVEST.md` sesuai PIC: **Orang 3** (wawancara anonim `R01–R05`, Google Form 5 soal, audit app SIMinvest, koding 50 ulasan bintang 1–3) & **Orang 4** (tes live 3 prompt WA SiMona `0887 5050 700` + benchmark kompetitor).
+2. **Orang 5**: tonton cepat 15 menit 2 rekaman mentorship panitia (`E24`: `youtube.com/live/qoyQVbIXThk` & `youtube.com/live/DaB6yg1c94M` — ekstraksi otomatis sebelumnya terkena `RATE_LIMITED`) dan cek visual *rate card* IDR Meta Pricing (`E13`) + PDF resmi KSEI/OJK (`E16–E17, E25, E29`).
+3. **Orang 1 & Editor**: gabungkan temuan lapangan ke slot `[SLOT DATA LAPANGAN]` / `[SLOT KUTIPAN ANONIM]` & lengkapi nama lengkap 5 anggota (`Orang 1–5`) di Cover `proposal/SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest_DRAFT.docx`, cek jumlah halaman render aktual (**tepat 8–10 halaman isi**, target 9), lalu **freeze `v1`** (target 28 Des).
 4. Lakukan review independen terhadap rubrik `P01 h.25` (maks. 2 revisi).
 5. Ekspor PDF final **`SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest.pdf`** (≤10 MB, 0 PII), pastikan seluruh 5 anggota memahami isi untuk *Live Q&A* (`E28`), kirim ke portal, dan simpan tanda terima.
 

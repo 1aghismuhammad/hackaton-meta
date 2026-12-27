@@ -33,3 +33,15 @@ Nilai internal 0–5 per aspek; kontribusi = bobot × nilai / 5. Ini skala latih
 |Adoption Strategy|10|7|—|
 |Feasibility & Implementation Plan|10|6,9|—|
 |Team & Proposal Quality|5|9, seluruh PDF|—|
+
+## Peta Sinkronisasi Pembagian Tugas Tim DC4C (`Orang 1–5`) ↔ Struktur Resmi `P01 h.24`
+
+Pembagian peran tim menggunakan penomoran draf internal **Bab 1–9 + Appendix**, sedangkan naskah final wajib memakai **8 bagian resmi `P01 h.24` (Bab 1–7 + Bab 8 Appendix)**. Kerja tiap anggota tetap sama — cukup gunakan nomor resmi di kolom kanan saat menggabungkan naskah:
+
+| Anggota & Peran | Nomor di Daftar Tugas Tim (Lama) | Nomor Resmi Proposal (`P01 h.24`) | Catatan Penting |
+|---|---|---|---|
+| **Orang 1** — *Business Strategy & Project Lead* | `1.1–1.3`, `2.1`, `3.1`, `9.1–9.2` | **`1.1–1.3`**, **`2.1`**, **`3.1`**, **`7.4`** | Koordinasi finalisasi + isi nama lengkap 5 anggota di Cover. |
+| **Orang 2** — *AI, Technology & System Development* | `3.2–3.3`, `5.1–5.3`, `7.1–7.2` *(teknis)*, `Appendix D` *(schema)* | **`3.2–3.3`**, **`5.1–5.3`**, **`6.2`** *(roadmap teknis)*, **`7.3`** *(risiko teknis)*, **`Appendix D`** *(skema dummy Zero-PII)* | **Phase 1 belum coding prototype jadi** (`E20`, `E28`); fokus arsitektur *Dual-Path*, kepatuhan & skema *dummy*. |
+| **Orang 3** — *Product Research & UX Design* | `2.2` *(user)*, `3.1` *(UX)*, `4.1–4.3`, `Appendix B & C` | **`2.2`** *(`M1–M3` + data lapangan)*, **`3.1`** *(UX)*, **`4.1–4.3`**, **`Appendix B & C`** | PIC utama slot wawancara `R01–R05`, audit app & 50 ulasan bintang 1–3. |
+| **Orang 4** — *Marketing, Customer Engagement & GTM* | `2.2` *(kanal)*, `3.1` *(mkt)*, `6.1–6.2`, `7.1–7.2` *(adopsi)* | **`2.2`** *(`M4–M5` + tes WA SiMona)*, **`3.1`** *(GTM)*, **`6.1–6.2`**, **`7.3`** *(risiko adopsi)* | PIC tes live 3 prompt WA SiMona (`0887 5050 700`) & alur CTWA. |
+| **Orang 5** — *Business Analyst & Financial Strategy* | `2.3`, `1.3` *(dampak)*, `8.1–8.3`, `7.2` *(bisnis)*, `Appendix A & D` *(KPI)* | **`2.3`**, **`1.3`**, **`7.1–7.3`**, **`Appendix A & D`** | Pakai workbook `reports/siminvest_cac_sensitivity_model.xlsx` (bukan tebakan `~8%/15%/22%`); cek visual Meta Pricing & PDF KSEI/OJK. |

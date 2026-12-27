@@ -15,7 +15,7 @@ Ini peta peran, bukan instalasi agen. OpenCode menyediakan general dan explore; 
 ## Alur kerja
 
 1. Sebelum memilih: riset pasar, perilaku, bisnis dan MBA berjalan paralel pada pertanyaan berbeda. Koordinator menggabungkan bukti untuk FR1. Jangan menjalankan tujuh sesi hanya untuk mengisi peran.
-2. Assignment resmi terkunci: **SIMinvest (`P01 h.15`)**, solusi **`SIMinvest Buddy`**, **Tim `DC4C` (`SMH26-GZNX47`, Universitas Negeri Semarang)**. Lima penanggung jawab mengikuti split rapat tim **3 Problem SIMinvest + 2 Problem Meta/Kanal** (rincian di `reports/03-FIELD-KIT-TIM-SIMINVEST.md`). Tiap hasil mendapat satu reviewer silang. **Dhifansa** mengoordinasikan keputusan tim.
+2. Assignment resmi terkunci: **SIMinvest (`P01 h.15`)**, solusi **`SIMinvest Buddy`**, **Tim `DC4C` (`SMH26-GZNX47`, Universitas Negeri Semarang)**. Lima penanggung jawab mengikuti pembagian resmi **`Orang 1–5`** yang telah dipetakan ke struktur `P01 h.24` (Bab 1–7 + 8 Appendix; rincian di `proposal/OUTLINE.md` & `docs/06-RENCANA-PROPOSAL.md`). Tiap hasil mendapat satu reviewer silang. **Dhifansa** mengoordinasikan keputusan tim.
 3. Format tugas: ID, versi input, satu pertanyaan, sumber yang boleh dipakai, cakupan output, batas waktu, kriteria selesai. Hasil: jawaban | bukti dan lokasi | ketidakpastian | temuan kontra | tindakan berikut. Satu penulis per berkas.
 4. Editor membekukan versi; reviewer baru tanpa skor penulis menilai semua aspek. Koordinator memeriksa temuan, editor memperbaiki, reviewer memeriksa ulang. Hanya tim boleh menyetujui submission.
 
