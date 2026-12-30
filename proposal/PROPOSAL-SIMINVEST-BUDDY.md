@@ -1,351 +1,379 @@
-# Martech Hackathon 2026 — 1ENGAGE × Meta
+# Martech Hackathon 2026 (1ENGAGE x Meta)
 
-## Proposal Bisnis — Use Case: SIMinvest (PT Sinarmas Sekuritas)
+## Proposal Bisnis: Use Case SIMinvest (PT Sinarmas Sekuritas)
 
-### **SIMinvest Buddy**
-**Optimalisasi Funnel Onboarding, Pemulihan KYC & Aktivasi Transaksi Pertama melalui Meta Business Agent di WhatsApp**
+### SIMinvest Buddy
+**Pemulihan KYC dan Aktivasi Transaksi Pertama Investor Pemula melalui WhatsApp Resmi SiMona**
 
-*Solusi Pendampingan Out-of-App Berbasis Kepercayaan, Kepatuhan OJK & UU PDP untuk Menekan CAC dan Kebocoran Transaksi Pertama Investor Pemula*
-
----
-
-| Identitas Resmi | Detail |
+| Identitas Tim | Keterangan |
 |---|---|
-| **Nama Tim** | **DC4C** |
-| **Kode Tim** | **SMH26-GZNX47** |
-| **Institusi** | **Universitas Negeri Semarang** |
-| **Use Case Resmi** | **SIMinvest** — PT Sinarmas Sekuritas *(Assignment 17 Des 2026)* |
-| **Nama File Final** | `SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest.pdf` |
-| **Tanggal Pengumpulan** | `[ISI TANGGAL SUBMIT — Batas Resmi: 31 Desember 2026, 23.59 WIB]` |
+| Nama Tim | DC4C |
+| Kode Tim | SMH26-GZNX47 |
+| Institusi | Universitas Negeri Semarang |
+| Use Case | SIMinvest (PT Sinarmas Sekuritas, assignment 17 Des 2026) |
+| Nama File Final | SMH26-GZNX47_Universitas Negeri Semarang_SIMinvest.pdf |
+| Tanggal Pengumpulan | [Isi Tanggal Submit, batas resmi 31 Desember 2026 pukul 23.59 WIB] |
 
-**Susunan Anggota Tim (Lengkapi Nama Lengkap Sebelum Ekspor PDF):**
-1. `[Nama Lengkap — Dhifansa]` — Business Strategy & Project Lead *(Koordinator; Funnel & KYC Rescue)*
-2. `[Nama Lengkap — Aghis]` — AI, Technology & System Development *(Arsitektur Dual-Path, Sinergi SiMona & Kepatuhan AI)*
-3. `[Nama Lengkap — Ghani]` — Product Research & UX Design *(Riset Pengguna, Persona, User Journey & Skrip WA)*
-4. `[Nama Lengkap — Raja]` — Marketing, Customer Engagement & GTM *(6-Stage Engagement Loop, CTWA & Strategi Adopsi)*
-5. `[Nama Lengkap — Rafa]` — Business Analyst & Financial Strategy *(Market Sizing, Model Sensitivitas CAC & Kerangka KPI)*
+**Anggota Tim (lengkapi nama lengkap sebelum ekspor PDF):**
+1. [Nama Lengkap - Dhifansa] (Business Strategy dan Project Lead)
+2. [Nama Lengkap - Aghis] (AI, Technology, dan System Development)
+3. [Nama Lengkap - Ghani] (Product Research dan UX Design)
+4. [Nama Lengkap - Raja] (Marketing, Customer Engagement, dan GTM)
+5. [Nama Lengkap - Rafa] (Business Analyst dan Financial Strategy)
 
-*Catatan integritas: Halaman Cover ini dan Bagian 8 (Appendix) berada di luar hitungan 9 halaman isi utama (`P01 h.24`). Seluruh angka internal brief dilabeli `[Brief]`, verifikasi halaman sumber primer `[Fakta-V]`, ringkasan sekunder `[Eksternal-Snippet]`, dan perhitungan parametrik `[Simulasi]`.*
+*Catatan sumber: Cover dan Bab 8 (Appendix) berada di luar hitungan 8 sampai 10 halaman isi utama (P01 h.24). Label [Brief] merujuk pada data panitia, [Fakta-V] pada pengecekan langsung, [Eksternal-Snippet] pada ringkasan sumber resmi, dan [Simulasi] pada perhitungan parametrik.*
 
 <!-- PAGE_BREAK -->
 
 # 1. Executive Summary
 
-**SIMinvest tidak sekadar kekurangan instalasi iklan, melainkan kehilangan 97 dari 100 pendaftar berbayar sebelum transaksi pertama.** Berdasarkan data brief kompetisi (`P01 h.15` `[Brief]`), belanja iklan Rp500.000 per 100 instalasi (Rp5.000/install) hanya menghasilkan 3 pengguna bertransaksi—melambungkan biaya akuisisi (**CAC**) ke **Rp166.667**. Kebocoran bernilai tinggi terjadi pada tiga titik: 2 pengguna macet saat KYC, 25% KYC selesai gagal akibat data yang dapat diperbaiki (1,75 orang), dan 41% pengguna yang sudah disetujui (2 orang bulat) tidak pernah bertransaksi pertama.
+Dari Rp500.000 biaya iklan untuk 100 instalasi aplikasi (Rp5.000 per instalasi), SIMinvest hanya mendapat 3 pengguna yang sampai ke transaksi pertama (P01 h.15 [Brief], E03). Sisanya 97 orang berhenti di tengah jalan. Akibatnya, biaya akuisisi (CAC) naik ke Rp166.667 per pengguna bertransaksi.
 
-Kami mengusulkan **`SIMinvest Buddy`**, sebuah **Meta Business Agent** di WhatsApp yang meningkatkan kanal resmi *out-of-app* **SiMona (`0887 5050 700`)** dari layanan reaktif menjadi pendamping *onboarding*, pemulihan KYC (*KYC rescue*), dan aktivasi transaksi pertama secara proaktif. `SIMinvest Buddy` bekerja **komplementer**—bukan menggantikan—ekosistem *in-app* SIMinvest (`SimGoal`, `SimCash`, `SimPlan`, `SimInvest Lab`, `Morning Call`, `Stock Picks`, serta asisten di dalam aplikasi), melalui mekanisme *deep-link* aman dan eskalasi manusia berbasis **1-tap WhatsApp Voice Call bebas pulsa**.
+Masalah paling mahal ada pada 9 orang yang sudah mau repot memulai verifikasi identitas (e-KYC). Dua orang berhenti di tengah formulir. Sebanyak 25% dari 7 orang yang selesai mengisi (1,75 orang) ditolak karena kesalahan data yang sebenarnya bisa diperbaiki. Lalu 41% dari akun yang sudah disetujui (2 orang bulat) tetap tidak pernah membeli produk apa pun (E04). Menambah anggaran iklan sebelum menambal tiga kebocoran ini hanya membuat biaya akuisisi makin boros.
 
-Untuk menghindari risiko penolakan platform dan pelanggaran hukum pasar modal, solusi ini dilengkapi **lima pagar kepatuhan**: (1) arsitektur dua jalur (*sandbox* MBA di hackathon vs produksi resmi Cloud API + WhatsApp Flows bagi vertikal Finance, `E06/E12`), (2) *Zero-PII* di chat (`E11`), (3) *e-KYC* tetap di sistem resmi (`POJK 8/2023`), (4) larangan saran saham mandiri & *Anti-FOMO* (`POJK 5/2019` & `22/2023`), serta (5) persetujuan *opt-in/opt-out* (`UU PDP 27/2022`).
+Pengecekan tim di lapangan menguatkan pola tersebut. Dari 50 ulasan terbaru bintang 1 sampai 3 di Google Play Store ([Fakta-V]), 40% keluhan berpusat pada gagal verifikasi KTP/wajah dan urusan RDN/bank. Saat tim menguji langsung akun WhatsApp resmi SiMona (0887 5050 700) pada 28 Desember 2026, bot menu statis hanya mengulang daftar 10 FAQ ketika ditanya soal gagal KTP. Lebih parah lagi, saat ditanya apakah nomor tersebut resmi dari SIMinvest, bot justru mengirim file Form_Perubahan_Data_Individu.pdf yang meminta pengisian alamat dan nomor KTP dengan tinta hitam.
 
-| Indikator Utama | Baseline `[Brief]` | Ilustrasi Target Sensitivitas `[Simulasi]` | Dampak Strategis |
+Kami mengusulkan **SIMinvest Buddy**, yaitu pembaruan pada kanal WhatsApp resmi SiMona (0887 5050 700) agar bisa menghubungi dan membantu pendaftar secara aktif di luar aplikasi ([Fakta-V] E15). Tugasnya sederhana. Pertama, memakai Kode Sesi 4 digit (#4829) dari dalam aplikasi agar pengguna yakin chat itu resmi, bukan penipuan. Kedua, menjelaskan alasan gagal KYC dengan bahasa biasa dan memberi tautan langsung ke layar perbaikan di aplikasi tanpa meminta foto KTP atau NIK di chat. Ketiga, membantu 41% akun pasif lewat formulir WhatsApp Flows singkat menuju pilihan belajar mulai Rp10.000 di SimGoal, ditambah tombol telepon suara WhatsApp gratis ke petugas CS jika masalah mentok (E24).
+
+Agar aman untuk perusahaan efek di Indonesia, sistem ini memakai lima batas aturan. Jalur demo hackathon memakai sandbox Meta Business Agent dari 1ENGAGE, sedangkan produksi memakai WhatsApp Cloud API dan WhatsApp Flows karena aturan Meta mengecualikan sektor Finance pada native MBA (E06, E12, E22). Filter otomatis memblokir input NIK dan foto KTP di chat (E11). Verifikasi e-KYC tetap berjalan penuh di aplikasi resmi SIMinvest sesuai POJK 8/2023 (E25). Bot dilarang memberi saran beli atau jual saham sesuai POJK 5/2019 dan 22/2023 (E17). Seluruh pesan proaktif hanya dikirim ke pengguna yang memberi izin, dan berhenti seketika saat pengguna mengetik STOP sesuai UU PDP 27/2022 (E29).
+
+| Indikator Utama (Tersinkronisasi Excel) | Kondisi Awal [Brief] | Rentang Uji Sensitivitas [Simulasi] | Catatan Penting |
 |---|---|---|---|
-| Populasi *eligible* intervensi | **5,75 orang** / 100 install | 63,9% dari pendaftar KYC (`5,75 / 9`) | Fokus pada *high-intent users* |
-| Tambahan transactor (`Δ`) | 3,00 user / 100 install | **+0,50 s.d. +1,50 user** *(bukan prediksi)* | Plafon teoritis: `Δ_max = +3,91` |
-| CAC iklan per transactor | **Rp166.667** | **Rp142.857 – Rp111.111** (-14,3% s.d. -33,3%) | Biaya WA murni hanya Rp4.553–Rp14.969 |
+| Pengguna sasaran intervensi | 5,75 orang / 100 instalasi | 63,9% dari pendaftar KYC (5,75 / 9) | 2 macet KYC + 1,75 gagal data + 2 pasif (E10) |
+| Tambahan pengguna transaksi (Δ) | 3,00 orang / 100 instalasi | +0,50 s.d. +1,50 orang (bukan prediksi) | Batas atas hitung teoritis Δ_max = +3,9071 |
+| CAC iklan saja per transactor | Rp166.667 | Rp142.857 s.d. Rp111.111 (-14,3% s.d. -33,3%) | Dihitung dari Rp500.000 dibagi (3 + Δ) |
+| CAC lengkap (+ biaya WA dan LLM) | Rp166.667 (tanpa WA) | Rp146.049 s.d. Rp113.593 (-12,4% s.d. -31,8%) | Termasuk Rp11.170 per 100 instalasi, belum C_fixed |
+| Biaya pesan WA murni (+ PPN 11%) | Rp0 | Rp4.553 s.d. Rp14.969 / 100 instalasi | Hanya 0,9% sampai 3,0% dari biaya iklan (E13) |
 
-**Keputusan yang Diminta:** Menyetujui **Pilot A/B Test 30 hari** yang membandingkan `SIMinvest Buddy` terhadap kelompok kontrol notifikasi statis non-AI, dengan syarat berhenti ketat (`PII tersimpan = 0`, pelanggaran OJK = `0`, dan pemantauan *block rate*).
+**Usulan keputusan:** SIMinvest tidak perlu langsung menerapkan sistem ini ke semua nasabah. Cukup uji dulu lewat Pilot A/B Test selama 30 hari pada 10% sampai 20% pendaftar baru yang memberi izin, lalu bandingkan hasilnya dengan pesan template statis biasa. Jika ada 1 saja kebocoran data pribadi, 1 pelanggaran aturan saran saham OJK, atau tingkat blokir mencapai 3%, uji coba langsung dihentikan.
 
 <!-- PAGE_BREAK -->
 
 # 2. Problem Statement & Market Opportunity
 
-## 2.1 Funnel Akuisisi SIMinvest & Populasi Bocor *High-Intent*
+## 2.1 Funnel Akuisisi SIMinvest dan Populasi Bocor
 
-Setiap Rp500.000 belanja iklan digital SIMinvest menyisakan **5,75 pengguna berniat tinggi** yang gagal dikonversi setelah memasuki proses pendaftaran (`P01 h.15` `[Brief]`; audit `E10`). Menambah anggaran iklan tanpa menambal kebocoran ini hanya melipatgandakan pemborosan CAC.
+Dari 100 orang yang menginstal aplikasi SIMinvest lewat iklan (biaya Rp500.000), 42 orang membuka beranda dan hanya 9 orang yang mulai mengisi e-KYC. Dari 9 orang berniat tinggi ini, 5,75 orang (63,9%) berhenti sebelum bertransaksi pertama (P01 h.15 [Brief], E10). Catatan transparansi (E09): kolom Product pada slide SIMinvest (P01 h.15) sama persis dengan slide Multifinance (P01 h.14), sehingga analisis ini hanya memakai data Profile, Customer, Pain Points SIMinvest, dan pengecekan langsung siminvest.id (E15).
 
-| Tahap Funnel (per 100 Instalasi) | Jumlah `[Brief]` | Kebocoran | Status Intervensi `SIMinvest Buddy` |
+| Tahap Funnel (per 100 Instalasi) | Jumlah [Brief] | Kebocoran | Fokus Penanganan SIMinvest Buddy |
 |---|---:|---|---|
-| Instalasi iklan (`Rp5.000/install`) | 100 | — | Hulu opsional via *Click-to-WhatsApp Ads* |
-| Membuka beranda aplikasi | 42 | -58 orang | Edukasi modal Rp10rb & legalitas OJK |
-| Memulai KYC | 9 | -33 orang | *Trust Handshake* (opt-in + Kode Sesi `#4829`) |
-| Menyelesaikan KYC | 7 | **-2 orang (macet)** | **Target 1:** *Abandoned KYC Rescue* |
-| Disetujui / RDN aktif | 5 | **1,75 gagal *fixable*** *(25% × 7)* | **Target 2:** *Bad-Data KYC Recovery* |
-| Transaksi pertama | **3** | **-2 orang** *(bulat 40%; brief: 41%)* | **Target 3:** *First-Rp10k Activation Ladder* |
+| Instalasi iklan (Rp5.000/install) | 100 | - | Kanal awal opsional lewat iklan Click-to-WhatsApp |
+| Membuka beranda aplikasi | 42 | -58 orang | Jawab pertanyaan dasar soal OJK dan modal Rp10.000 |
+| Memulai proses e-KYC | 9 | -33 orang | Izin pesan WA di aplikasi dan Kode Sesi #4829 |
+| Menyelesaikan pengisian KYC | 7 | -2,00 orang (macet) | Target 1: pengingat dan panduan lanjut KYC (>2 sampai 6 jam) |
+| Disetujui / RDN aktif | 5 | 1,75 gagal data (25% x 7) | Target 2: penjelasan kode error dan tautan perbaikan |
+| Transaksi pertama selesai | 3 | -2,00 orang (brief: 41%) | Target 3: bantuan top-up RDN dan pilihan belajar Rp10.000 |
 
-## 2.2 Dekomposisi Akar Masalah ("3 SIMinvest + 2 Meta/Kanal")
+## 2.2 Lima Akar Masalah dan Hasil Pengecekan Lapangan
 
-Analisis tim DC4C memetakan lima akar masalah yang menyebabkan kebocoran di atas:
+Kebocoran di atas berasal dari tiga kendala di sisi produk dan pengguna SIMinvest, ditambah dua kendala di sisi kanal komunikasi:
 
-- **M1 — *KYC Failure & Data Quality Drop-off* (Sisi SIMinvest):** Foto e-KTP silau/buram, *liveness check* gagal, nama rekening bank berbeda ejaan atau berstatus *dormant*, serta kebingungan NPWP mahasiswa (`[Eksternal-Snippet]` `E27`). Penolakan tanpa panduan perbaikan memicu penghentian total.
-- **M2 — *Approved-to-First-Transaction Leak* (Sisi SIMinvest):** Pengguna yang sudah mendaftar dan disetujui berhenti pada tahap *"lihat-lihat saja"* karena *analysis paralysis* (pilihan ratusan saham), *loss aversion*, dan kebingungan cara *top-up* RDN.
-- **M3 — Friksi Penemuan Fitur & Defisit Kepercayaan (Sisi SIMinvest):** Fitur pemula asli SIMinvest—modal mulai **Rp10.000**, **`SimGoal`**, dan **`SimInvest Lab`** (`[Fakta-V]` `E15`)—serta istilah pasar modal (*lot*, *bid/offer*, siklus `T+2`) belum hadir pada momen keraguan. Di saat bersamaan, maraknya grup WA/Telegram palsu mengatasnamakan SIMinvest (`E14`) memicu kecurigaan terhadap pesan proaktif.
-- **M4 — *Channel Disconnect: Out-of-App vs In-App* (Sisi Kanal/Meta):** Begitu pengguna menutup aplikasi saat gagal KYC atau pasca-RDN aktif, asisten *in-app* tidak lagi menjangkau mereka. Kanal WhatsApp resmi eksisting (`SiMona`) masih dominan reaktif menunggu keluhan pengguna.
-- **M5 — *Generic One-Way Re-Engagement* & Batas Platform (Sisi Kanal/Meta):** Notifikasi *push*/email satu arah mudah diabaikan karena tidak menjawab *edge case* personal, sedangkan komunikasi finansial di WhatsApp wajib patuh larangan PII (`E11`) dan aturan vertikal Finance (`E06`).
+1. **Gagal KYC dan kualitas data (M1).** Foto e-KTP buram atau silau, verifikasi wajah (VerMuk) gagal, ejaan nama di rekening bank berbeda dengan KTP, rekening bank tidak aktif (dormant), serta mahasiswa bingung saat melihat kolom NPWP (E27).
+2. **Berhenti setelah akun disetujui (M2).** Sebanyak 41% pemilik RDN aktif hanya melihat-lihat aplikasi karena bingung memilih dari ratusan saham, takut rugi, dan tidak paham cara mengisi saldo RDN (E04).
+3. **Fitur pemula kurang terlihat dan curiga penipuan (M3).** SIMinvest sebenarnya sudah punya fitur modal Rp10.000, SimGoal, dan SimInvest Lab ([Fakta-V] E15), tetapi info ini sering tidak muncul saat pemula sedang ragu. Di sisi lain, banyaknya grup WhatsApp dan Telegram palsu membuat orang mudah curiga pada pesan proaktif (E14).
+4. **Kanal terputus saat pengguna keluar aplikasi (M4).** Begitu pengguna menutup aplikasi karena gagal KYC atau bingung cara setor dana, bantuan di dalam aplikasi tidak bisa lagi menjangkau mereka.
+5. **Pesan satu arah yang mudah diabaikan (M5).** Notifikasi aplikasi dan email tidak bisa menjawab pertanyaan khusus tiap orang. Sementara pesan di WhatsApp punya aturan ketat soal larangan data pribadi dan kategori Finance (E06, E11).
 
-> **`[SLOT DATA LAPANGAN — PIC: Orang 3 & Orang 4 (Sebelum Freeze v1, 28 Des)]`**  
-> *Masukkan ringkasan: (1) hasil koding 50 ulasan bintang 1–3 Play Store (`K1–K5`), (2) proporsi Google Form 5 pertanyaan (`n = ...`), (3) tes live WA SiMona (`0887 5050 700`), dan (4) temuan 3–5 wawancara netral (`R01–R05`)—termasuk temuan kontra.*
+**Temuan langsung tim DC4C di lapangan ([Fakta-V], rincian dan 3 tangkapan layar tersensor ada di Appendix B):**
+
+Pertama, dari koding 50 ulasan terbaru bintang 1 sampai 3 di Google Play Store (9 Mei sampai 24 Desember 2026, dari rating umum 4,62 atas 21.080 ulasan), sebanyak 40% keluhan jatuh pada urusan verifikasi identitas e-KYC/VerMuk (18%, 9 ulasan) dan kendala RDN/rekening/top-up (22%, 11 ulasan). Sisanya soal login/performa aplikasi (22%), fitur transaksi (12%), dan layanan pelanggan/lainnya (26%). Menariknya, ada pengulas pada 31 Agustus 2026 yang menulis respon CS cepat dan ramah, tetapi tetap memberi bintang 2 karena status verifikasinya macet tanpa kejelasan. Jadi kecepatan CS saja tidak cukup tanpa info status dan cara perbaikannya.
+
+Kedua, pada 28 Desember 2026 pukul 14.09 sampai 14.10 WIB, tim mencoba mengirim pesan ke akun WhatsApp resmi SiMona (+628875050700). Sapaan awal hanya dibalas daftar 10 FAQ dengan batas waktu 3 menit. Saat ditanya "kenapa verifikasi KTP saya gagal terus yaa", bot mengulang menu yang sama tanpa penjelasan. Saat ditanya "Apakah nomor ini resmi dari SIMInvest", bot justru mengirim Form_Perubahan_Data_Individu.pdf yang menyuruh pengguna mengisi nama, alamat, dan nomor KTP dengan tinta hitam. Uji ini membuktikan langsung masalah M4 dan M5. Sebagai catatan keterbatasan, sampel bintang 1 sampai 3 mencerminkan kelompok yang mengeluh (bukan seluruh nasabah), dan wawancara langsung pengguna (R01 sampai R05) dijadwalkan masuk pada tahap Pilot 30 hari.
 
 <!-- PAGE_BREAK -->
 
-## 2.3 Peluang Pasar (*Bottom-Up Sizing*) & Mengapa Kanal WhatsApp Menang
+## 2.3 Peluang Pasar, Benchmark Industri, dan Posisi Kompetitor
 
-Pasar modal Indonesia didorong oleh investor muda yang sangat akrab dengan WhatsApp, namun memiliki celah literasi keuangan nyata. Artinya, **hambatan terbesar bukan akses aplikasi, melainkan jembatan kepercayaan dan pemahaman.**
+Jumlah investor muda di Indonesia terus naik dan hampir semuanya memakai WhatsApp setiap hari. Masalahnya, pemahaman keuangan belum secepat pertumbuhan jumlah akun. Artinya, yang kurang bukan akses ke aplikasi, melainkan bantuan yang mudah dimengerti saat orang baru mulai mendaftar.
 
-| Lapisan Pasar | Estimasi & Definisi | Bukti & Status | Relevansi untuk SIMinvest |
+| Lapisan Pasar | Estimasi Data (2024 sampai 2026) | Sumber dan Status | Arti bagi SIMinvest |
 |---|---|---|---|
-| **TAM** *(Distribusi Digital)* | **~235 juta** pengguna internet RI (penetrasi **81,72%**, 2026); **>98%** aktif memakai WhatsApp. SNLIK OJK–BPS 2024: literasi **65,43%** vs inklusi **75,02%** (celah **9,59 pp**). | `[Eksternal-Snippet]` APJII, OJK–BPS (`E16`) | WhatsApp menghilangkan friksi berpindah aplikasi sekaligus menjadi kanal paling familiar bagi pemula. |
-| **SAM** *(Investor Ritel Muda)* | **20,34–20,35 juta SID** akhir 2025 (**+36,82% yoy** dari 14,87 juta di 2024), tumbuh menembus **>30 juta SID** pada 2026. **52%–55%** berusia **≤30 tahun**. | `[Eksternal-Snippet]` KSEI (`E16`) | Gen Z/Milenial merupakan motor utama pertumbuhan pasar modal dan sasaran utama akuisisi iklan SIMinvest. |
-| **SOM** *(Populasi Intervensi)* | **5,75%** dari total instalasi iklan (**63,9%** dari pendaftar KYC). Skala simulasi 100rb–500rb install/thn = **5.750–28.750 pengguna *eligible*/thn**. | `[Brief]` `P01 h.15` + `[Simulasi]` `E10` | Pemulihan pendaftar *high-intent* jauh lebih hemat dibanding membeli instalasi baru. |
+| TAM (Pengguna Digital RI) | 235,26 juta pengguna internet (81,72%, APJII 2026) dan lebih dari 98% memakai WhatsApp. SNLIK OJK-BPS 2025 mencatat literasi keuangan 66,46% melawan inklusi 80,51% (selisih 14,05 poin, naik dari 65,43% vs 75,02% pada 2024). | [Eksternal-Snippet] APJII, OJK-BPS (E16) | Pengguna tidak perlu memasang aplikasi tambahan. WhatsApp jadi tempat paling wajar untuk menutup celah pemahaman pemula. |
+| SAM (Investor Ritel Muda) | 20,34 juta SID di akhir 2025 (naik 36% sampai 37% dari 14,87 juta pada 2024) dan terus tumbuh mencapai 35,78 juta SID di akhir 2026. Sekitar 52% sampai 55,25% berusia 30 tahun ke bawah. | [Eksternal-Snippet] KSEI (E16) | Anak muda mendominasi jumlah akun, tetapi porsi dana kelolaannya masih di bawah 4%. Aktivasi transaksi pertama jadi kunci. |
+| SOM (Pendaftar Sasaran) | 5,75% dari total instalasi iklan (63,9% dari pendaftar KYC). Pada simulasi 100 ribu sampai 500 ribu instalasi per tahun, ada 5.750 sampai 28.750 orang sasaran setiap tahun. | [Brief] P01 h.15 + [Simulasi] E10 | Menyelamatkan pendaftar yang sudah terbayar biaya iklannya jauh lebih murah daripada membeli trafik baru. |
 
-**Mengapa Kanal Lama Gagal vs Bukti Kanal WhatsApp di Sektor Finansial RI:**  
-Notifikasi aplikasi mudah dimatikan (*disabled*) dan email memiliki keterbukaan rendah; keduanya bersifat satu arah tanpa ruang tanya jawab *edge case*. Di sisi lain, studi kasus resmi sektor finansial Indonesia—**Bank Mandiri** (*"Consistent Messaging Builds Trust that Boosts Conversions"*, `[Eksternal-Snippet]` `E26`)—mencatat bahwa alur verifikasi terstruktur di WhatsApp menyumbang **37% dari total konversi** dan **+56% kenaikan respons terhadap notifikasi verifikasi**. *(Catatan: angka ini merupakan benchmark eksternal perbankan, bukan proyeksi otomatis SIMinvest.)*
+**Kenapa WhatsApp bekerja lebih baik dari notifikasi biasa.** Notifikasi aplikasi sering dimatikan dan email jarang dibuka. Keduanya juga satu arah. Di sektor keuangan Indonesia, studi kasus resmi WhatsApp Business bersama Bank Mandiri ([Eksternal-Snippet] E26) mencatat bahwa alur pesan verifikasi di WhatsApp menyumbang 37% dari total konversi dan menaikkan respon nasabah terhadap notifikasi verifikasi sebesar 56% (ditambah kenaikan 42% pada pendapatan bunga bersih program cicilan). Angka ini adalah pembanding eksternal dari perbankan, bukan janji hasil otomatis untuk SIMinvest.
 
-**Posisi Kompetitif SIMinvest vs Pesaing Ritel:**  
-Kompetitor utama mengelola pemulihan KYC dan aktivasi secara kuat di dalam aplikasi: **Bibit** mengandalkan *robo-advisor* dan integrasi RDN Bank Jago; **Stockbit** memakai status perbaikan *in-app* dan komunitas *Stream*; **Ajaib** mengirim email alasan penolakan ditambah *Live Chat* (`[Eksternal-Snippet]`). Celah diferensiasi **`SIMinvest Buddy`** adalah menyatukan **pemulihan KYC berbasis kode error + panduan *top-up* spesifik bank + tangga transaksi pertama Rp10.000 (`SimGoal`)** secara proaktif di **WhatsApp**, dilengkapi kode anti-scam dan *Voice Call CS* bebas pulsa.
+**Tarif publik SIMinvest dan perbandingan dengan kompetitor.** Dari informasi publik ([Eksternal-Snippet], untuk dicek ulang di S&K aplikasi saat finalisasi), SIMinvest menerapkan minimal deposit Rp0, reksa dana mulai Rp10.000, bebas biaya admin bulanan, serta biaya beli saham sekitar 0,14% sampai 0,15% dan jual 0,24% sampai 0,25%. Posisi SIMinvest terhadap pesaing ritel tampak di tabel berikut.
+
+| Aspek Layanan | SIMinvest (Saat Ini) | Bibit | Stockbit Sekuritas | Ajaib | Nilai Tambah SIMinvest Buddy |
+|---|---|---|---|---|---|
+| Perbaikan gagal e-KYC | Pemberitahuan umum, belum ada alur pemulihan di WA | Sinkronisasi NIK/HP dan RDN Bank Jago | Perbaikan di dalam aplikasi dan Live Support | Email alasan penolakan, panduan dormant, Live Chat | Kirim alasan kode error di WA, jawab kendala khusus, dan tautan langsung ke layar perbaikan |
+| Aktivasi transaksi ke-1 | Fitur Rp10.000 dan SimGoal kurang terlihat (41% pasif) | Robo-advisor profil risiko langsung ke RDPU | Komunitas Stream dan virtual trading | Tampilan ringkas dan promo di dalam aplikasi | Formulir WA singkat, panduan top-up sesuai bank, pilihan SimGoal Rp10.000, dan tunda pengingat gajian |
+| Rasa aman di kanal chat | Punya SiMona 0887 5050 700, tapi terganggu grup palsu | Dominan di dalam aplikasi | Dominan di dalam aplikasi | Dominan di dalam aplikasi dan email | Kode Sesi #4829, blokir NIK otomatis, dan tombol telepon suara WA CS gratis |
 
 <!-- PAGE_BREAK -->
 
-# 3. Strategic Solution: The Meta Business Agent (`SIMinvest Buddy`)
+# 3. Strategic Solution: SIMinvest Buddy
 
-## 3.1 Konsep & *Value Proposition*
+## 3.1 Konsep dan Tiga Fungsi Utama
 
-**`SIMinvest Buddy` bukan *"SiMona kedua"*, melainkan pendamping *out-of-app* di WhatsApp yang mengarahkan pengguna ke aset resmi SIMinvest** (`SimGoal`, `SimInvest Lab`, *Help Center*, serta fitur edukasi seperti *Virtual Trading* *[perlu audit app]*)—bukan membuat produk investasi baru. Empat sifat intinya: **kontekstual** (dipicu status KYC/RDN), **personal** (sesuai pilihan hambatan), **terhubung** (*webhook* & *deep-link*), dan **terukur** (terkait hasil & *opt-out*). Dibanding template WA statis (uji BR3), nilai tambah AI ada pada jawaban *edge case*, triage adaptif, memori lintas hari, dan filter DLP/OJK.
+SIMinvest Buddy bukan akun bot baru yang terpisah, melainkan pembaruan langsung pada nomor WhatsApp resmi SiMona (0887 5050 700). Dari sisi pemasaran, fungsinya menjaga agar anggaran iklan yang sudah dibayar tidak terbuang saat pendaftar macet. Dari sisi pengguna, bantuannya datang sesuai kondisi akun saat itu tanpa meminta data pribadi di chat.
 
-## 3.2 Fitur Utama Solusi
+Cara kerjanya bertumpu pada tiga fungsi utama:
 
-1. ***Trust-by-Design Handshake* (Anti-Scam):** *Opt-in* in-app memberi **Kode Sesi 4-digit** (`#4829`) yang wajib muncul pada chat pertama WA resmi **SiMona (`0887 5050 700`)** + pengingat tanpa minta KTP/OTP/transfer pribadi.
-2. ***KYC Rescue Assistant* (Zero-PII Deep-Link):** Webhook `kyc_stalled` (>2–6 jam) / `kyc_rejected` (`ERR_KTP_GLARE`, `ERR_BANK_NAME_MISMATCH`, `ERR_BANK_DORMANT`, `ERR_NPWP_MISSING`) → penjelasan awam, Q&A *edge case* (mis. NPWP mahasiswa), filter DLP anti-NIK, dan **1-tap *deep-link*** tepat ke layar perbaikan aplikasi.
-3. ***First-Rp10k Activation Ladder* (WhatsApp Flows + Bonus Opsi C & A):** H+1/H+3/H+7 pasca-RDN aktif, *Flow* memilah 3 hambatan: panduan bank spesifik; **Opsi C** (`SimGoal`/RDPU mulai **Rp10.000** vs 1 lot `LQ45/IDX30` + edukasi `lot`/`bid-offer`/`T+2`); atau *Payday Snooze* 1× berizin. **Opsi A** *(compliance-gated)* merangkum **`Morning Call`** resmi bertanggal + disclaimer OJK—dan sengaja **menolak *Top Gainers* harian (*Anti-FOMO Guardrail*)**.
+1. **Verifikasi kanal dengan Kode Sesi (Anti-Scam).** Saat pengguna mulai mendaftar e-KYC di aplikasi, mereka bisa mencentang izin kabar lewat WhatsApp dan langsung melihat Kode Sesi 4 digit (contoh: #4829). Pesan pertama dari SiMona wajib memuat kode yang sama, disertai pengingat bahwa SIMinvest tidak pernah meminta foto KTP, OTP, PIN, atau transfer ke rekening pribadi (E14).
+2. **Bantuan perbaikan KYC tanpa data pribadi di chat.** Saat pendaftaran berhenti lebih dari 2 sampai 6 jam (kyc_stalled) atau ditolak karena data bisa diperbaiki (kyc_rejected, seperti foto KTP silau, gagal VerMuk, nama bank beda, rekening dormant, atau NPWP mahasiswa), bot menerjemahkan kode kendala itu ke bahasa sederhana. Jika pengguna telanjur mengetik 16 digit NIK atau mengirim foto KTP, filter otomatis langsung memblokir dan tidak menyimpannya (E11). Pengguna lalu diberi satu tombol tautan langsung ke layar perbaikan di aplikasi agar tidak perlu mengulang formulir dari nol.
+3. **Tangga aktivasi transaksi pertama mulai Rp10.000.** Untuk 41% akun aktif yang belum bertransaksi (E04), pada H+1, H+3, dan H+7 bot mengirim formulir WhatsApp Flows 2 layar (sekitar 10 detik) guna menanyakan hambatan utama. Jika bingung isi saldo, bot memberi langkah top-up sesuai bank pengguna tanpa menampilkan nomor RDN lengkap. Jika takut rugi atau bingung memilih produk, bot menjalankan Opsi C yang membandingkan reksa dana pasar uang atau SimGoal mulai Rp10.000 ([Fakta-V] E15) dengan kisaran harga 1 lot saham indeks likuid (LQ45/IDX30) beserta penjelasan singkat soal lot dan siklus T+2. Untuk peminat saham, Opsi A (setelah izin legal) merangkum Morning Call resmi bertanggal dengan disclaimer OJK, dan menolak menampilkan daftar saham naik harian agar pemula tidak terjebak FOMO. Jika belum punya dana dingin, pengguna bisa memilih tunda pengingat 1 kali ke tanggal gajian atau mengetik STOP untuk berhenti seketika.
 
-## 3.3 Sinergi *Out-of-App* (`SIMinvest Buddy`) vs Ekosistem *In-App* SIMinvest
+## 3.2 Pembagian Kerja dengan Aplikasi SIMinvest dan Uji Kebutuhan AI (BR3)
 
-| Dimensi | **`SIMinvest Buddy`** (*Out-of-App* WA) | Ekosistem & Asisten *In-App* SIMinvest |
+Agar biaya terkendali dan AI tidak dipakai untuk hal yang tidak perlu, aturan keamanan dikerjakan oleh kode pasti (deterministik). Model AI berbasis dokumen resmi hanya dipakai untuk menjawab pertanyaan bebas yang gagal dijawab menu statis SiMona.
+
+| Bagian Aplikasi SIMinvest | Tugas SIMinvest Buddy di WhatsApp | Pembagian Kode Pasti vs AI dan Batas Aman |
 |---|---|---|
-| **Posisi Kanal** | Upgrade proaktif WA resmi **SiMona (`0887 5050 700`)** | Di dalam aplikasi SIMinvest (`SimGoal`, `SimCash`, `SimPlan`, `Stock Picks`, *In-App Assistant* — *detail kapabilitas asisten in-app diverifikasi saat audit lapangan*) |
-| **Peran Utama** | Menjangkau *drop-off* luar aplikasi, pemulihan KYC, triage aktivasi, *re-engagement* | Unggah e-KYC terenkripsi, manajemen portofolio, analisis ahli & eksekusi order ber-PIN |
-| **Penghubung** | *Webhook* status + **1-tap *deep-link*** berkonteks | Konfirmasi hasil (`kyc_approved`, `first_trade`) kembali ke WA |
+| Modul e-KYC dan Dukcapil | Menjangkau 25% gagal data dan pendaftar macet (Profil 1: Nadia) | Kode pasti (100%): cek Kode Sesi #4829, perintah STOP, dan filter blokir NIK sebelum masuk AI. Unggah KTP tetap di aplikasi (POJK 8/2023). |
+| SimGoal, SimCash, SimPlan, Morning Call | Memilah hambatan 41% akun aktif pasif (Profil 2: Raka) | Gabungan WhatsApp Flows dan aturan: tanpa pembayaran atau nomor RDN di chat, dan menolak memberi rekomendasi saham mandiri. |
+| SimInvest Lab dan Help Center | Menjawab pertanyaan bebas yang gagal dijawab menu 10 FAQ (bukti tes 28 Des) | AI berbasis dokumen resmi (RAG): jawaban dikunci pada materi bertanggal. Nilai tambah AI diuji langsung melawan template statis pada Pilot A/B (BR3). |
+| Layanan CS dan Hotline 150 555 | Menyaring kendala awal dan mengalihkan kasus rumit (Profil 3: Maya) | Bot berhenti otomatis, kirim ringkasan non-pribadi ke petugas CS, dan tampilkan tombol 1-Tap WA Voice Call CS gratis tanpa pulsa (E24). |
 
 <!-- PAGE_BREAK -->
 
 # 4. Target Persona & User Journey Blueprint
 
-## 4.1 Kelompok Prioritas, Persona & Prinsip Desain UX `[Brief]`
+## 4.1 Kelompok Pengguna, Persona Utama, dan Prinsip Desain
 
-**Tiga kelompok pengguna** (rincian Appendix B.5): **(1) Tertahan/Gagal KYC** (*Prioritas MVP*), **(2) Approved Belum Bertransaksi** (*Prioritas MVP*, diwakili persona **Raka, 23 th** — *Gen Z First-Time Saver*: ingin mulai Rp10rb–Rp100rb di platform OJK, terhambat *loss aversion*, istilah *lot*/`T+2`, & curiga scam WA), serta **(3) Investor Butuh Bantuan Lanjutan** (*Tahap Lanjutan*).
+Dari data funnel dan ulasan Play Store, pengguna dibagi menjadi tiga kelompok (rincian di Appendix B.4). Kelompok pertama adalah **Nadia** yang tertahan atau gagal saat KYC (prioritas MVP). Kelompok kedua adalah **Raka** yang akunnya sudah disetujui tetapi belum bertransaksi (prioritas MVP). Kelompok ketiga adalah **Maya**, investor aktif yang butuh bantuan setelah transaksi (tahap lanjutan).
 
-**Prinsip Desain UX:** (a) jadikan status sistem sebagai konteks namun konfirmasi kebutuhan ke pengguna; (b) **jangan menyimpulkan kemampuan finansial/profil risiko hanya dari perilaku pasif**; (c) selalu sediakan opsi *"Belum sekarang"*, *"Lihat panduan"*, dan *"Hubungi petugas"*.
+**Persona fokus MVP (Raka, 23 tahun, pemula Gen Z).** Mahasiswa tingkat akhir atau pekerja baru yang memakai WhatsApp setiap hari. Tujuannya mencoba menyisihkan Rp10.000 sampai Rp100.000 di aplikasi resmi OJK. Kendalanya sederhana: takut uang hilang, bingung dengan istilah lot, bid/offer, dan T+2, tidak yakin cara transfer ke RDN, serta curiga pada pesan investasi di WhatsApp karena sering mendengar kasus penipuan (E14). Yang ia butuhkan adalah bukti kanal resmi, panduan top-up sesuai banknya, dan pilihan mulai dari Rp10.000 lewat SimGoal.
 
-- **`[SLOT KUTIPAN ANONIM — PIC: Orang 3 (R01–R05)]`:** *Sisipkan 1–2 kutipan nyata terkait KYC atau transaksi pertama.*
+**Tiga prinsip desain UX yang dipegang:**
+1. Pakai status sistem sebagai petunjuk awal, tetapi selalu biarkan pengguna mengonfirmasi sendiri kendalanya.
+2. Jangan pernah menebak kemampuan finansial atau profil risiko pengguna hanya karena akunnya masih pasif.
+3. Selalu sediakan tiga tombol kendali yang jelas: "Belum sekarang", "Lihat panduan", dan "Hubungi petugas".
 
-## 4.2 Alur Perjalanan End-to-End di WhatsApp
+## 4.2 Alur Perjalanan Pengguna di WhatsApp
 
-| # | *Trigger* | Respons `SIMinvest Buddy` (WA) | Aksi User | Output |
+| Tahap | Pemicu Sistem | Balasan SIMinvest Buddy di WhatsApp | Langkah Pengguna | Hasil Tercatat |
 |---:|---|---|---|---|
-| 1 | CTWA / *Opt-in* app | Sapaan + Kode Sesi `#4829` + info OJK & Rp10rb | *Opt-in* | `session_matched` |
-| 2 | `kyc_rejected` (`ERR_*`) | Alasan spesifik + Q&A *edge case* + filter DLP | *Deep-link* app | `rdn_active` |
-| 3 | `rdn_active`, `tx=0` (H+1) | *Flow* 2 layar: hambatan, bank, nominal | Pilih opsi | `preferred_bank` |
-| 4 | Bingung / Takut Rugi | Panduan bank + **Opsi C** (`SimGoal` Rp10rb) + `T+2` | Beli `SimGoal` | `first_trade` |
-| 5 | Belum Ada Dana / `STOP` | *Payday Snooze* 1× atau *opt-out* instan | Atur / `STOP` | Nol spam |
-| 6 | Gagal ≥2× / *dormant* | Ringkasan non-PII + **1-tap WA Voice Call CS** | Hubungi CS | Tiket tutup |
+| 1 | Klik iklan CTWA atau izin di aplikasi | Sapaan resmi SiMona, Kode Sesi #4829, info OJK dan modal Rp10.000 | Menyetujui izin kabar WA | session_matched |
+| 2 | Status kyc_rejected (kode error) atau macet | Penjelasan alasan dengan bahasa biasa, tanya jawab kendala khusus, dan blokir NIK | Mengetuk tautan ke layar perbaikan di aplikasi | kyc_resubmitted lalu rdn_active |
+| 3 | RDN aktif, transaksi masih 0 (H+1) | Kirim WhatsApp Flows 2 layar (hambatan, bank utama, nominal belajar) | Memilih kendala, bank, dan nominal | preferred_bank |
+| 4 | Pilih Bingung RDN atau Takut Rugi | Panduan top-up bank (tanpa nomor RDN) dan perbandingan SimGoal Rp10.000 + info T+2 | Isi saldo RDN dan beli produk pertama di aplikasi | first_trade (pengingat berhenti) |
+| 5 | Pilih Belum Ada Dana atau ketik STOP | Tunda pengingat 1 kali ke tanggal gajian atau hentikan pesan seketika | Pilih tanggal gajian atau ketik STOP | Nol pesan mengganggu (UU PDP) |
+| 6 | Gagal perbaikan 2 kali atau rekening dormant | Bot berhenti, kirim ringkasan non-pribadi ke CS, munculkan tombol telepon WA CS | Menelepon CS gratis via WA atau Live Chat | Tiket selesai ditangani |
 
-## 4.3 Eskalasi 3 Lapis (*Seamless Human Handoff*)
+## 4.3 Aturan Pengalihan ke Petugas Manusia (3 Lapis)
 
-- **Lapis 1 — AI WA:** FAQ, diagnosa kode error KYC, *edge case* non-PII, panduan bank, edukasi `lot`/`T+2`/RDPU, *Payday Snooze*.
-- **Lapis 2 — App SIMinvest (*Deep-Link*):** Unggah e-KTP/selfie, salin nomor RDN, *Stock Picks*, & order ber-PIN.
-- **Lapis 3 — CS Manusia & *WA Voice Call* Gratis:** Pada gagal ≥2×, `ERR_BANK_DORMANT`, indikasi scam, atau permintaan user, bot mengirim ringkasan non-PII ke CS + tombol **1-tap WA Voice Call tanpa pulsa** (`E24`) menggantikan `(021) 150 555`.
+Agar bot tidak memaksakan jawaban pada masalah rumit dan data nasabah tetap aman, penanganan dibagi menjadi tiga lapis:
+
+1. **Lapis 1 (Bot SIMinvest Buddy di WhatsApp).** Menjawab FAQ dasar, menerjemahkan kode gagal KYC, menjawab kasus khusus yang aman (seperti NPWP mahasiswa), memberi panduan transfer bank, menjelaskan istilah lot/T+2/reksa dana, dan mengatur pengingat tanggal gajian.
+2. **Lapis 2 (Aplikasi Resmi SIMinvest lewat tautan langsung).** Menangani semua langkah sensitif, yaitu unggah ulang KTP/swafoto, melihat dan menyalin nomor RDN lengkap, membuka halaman Stock Picks, dan menjalankan transaksi jual-beli dengan PIN.
+3. **Lapis 3 (Petugas CS dan 1-Tap WA Voice Call gratis).** Jika perbaikan gagal 2 kali atau lebih, rekening bank berstatus dormant, antrean verifikasi lewat 3 hari bursa, ada tanda penipuan, atau pengguna meminta petugas manusia, bot langsung berhenti. Sistem mengirim ringkasan non-pribadi (Kode Sesi, tahap, kode error) ke petugas CS agar pengguna tidak perlu mengulang cerita, lalu menampilkan tombol telepon suara WhatsApp bebas pulsa (E24) sebagai ganti hotline berbayar (021) 150 555.
 
 <!-- PAGE_BREAK -->
 
 # 5. Technical Feasibility & Ecosystem Architecture
 
-**Arsitektur dirancang dua jalur (*Dual-Path*) agar realistis di Phase 3 Hackathon Day sekaligus 100% legal untuk produksi sektor Finance di Indonesia—dengan pemetaan komponen khusus sekuritas, bukan *e-commerce* biasa.**
+## 5.1 Kapabilitas Resmi Meta dan Arsitektur Dua Jalur
 
-## 5.1 Arsitektur *Dual-Path* (MVP Hackathon vs Produksi Finance RI)
+Dokumentasi resmi Meta (meta-business-agent/overview, [Fakta-V] E06 dan E07) mendukung konektor API/webhook serta pengalihan ke aplikasi, tetapi mengecualikan sektor Finance pada native Meta Business Agent dan membatasi satu agen AI per nomor WhatsApp. Mengikuti arahan panitia (E22, E23), sistem memisahkan dua jalur di atas satu mesin pengaman yang sama (diagram lengkap ada di Appendix D):
 
-Dokumentasi resmi Meta (`meta-business-agent/overview`, `[Fakta-V]` `E06–E07`) menyatakan bahwa *native* **Meta Business Agent** mengecualikan vertikal **Finance** dan membatasi satu agen AI per nomor. Mengikuti arahan panitia (`E22`, `E23`) bahwa MBA boleh dieksplorasi dengan limitasi sesuai ketentuan, sistem memisahkan dua jalur:
+- **Jalur A (Demo Phase 3 Hackathon Day, 28 sampai 29 Januari 2027).** Aplikasi tiruan (dummy app) SIMinvest dan simulasi iklan CTWA dihubungkan ke API MBA serta nomor WhatsApp uji dari 1ENGAGE. Semua pesan melewati Middleware Guardrail (filter NIK, aturan OJK, RAG mini, SQLite tanpa PII) menuju webhook simulasi dan dasbor KPI.
+- **Jalur B (Produksi Sekuritas di Indonesia).** Menggunakan WhatsApp Business Cloud API dan WhatsApp Flows yang diizinkan bagi institusi keuangan (E12), lalu dihubungkan ke orkestrator AI di infrastruktur PT Sinarmas Sekuritas sesudah audit konfigurasi nomor SiMona (0887 5050 700).
 
-- **Jalur A — Phase 3 Hackathon Day (MVP Sandbox):** *Entry point* CTWA & *Dummy App* SIMinvest terhubung ke **API MBA & akun WA uji dari 1ENGAGE**, middleware guardrail (DLP regex + OJK prompt + State DB SQLite/JSON), serta data sintetis (`KYC_REJECTED`, `APPROVED_NO_TX`, *Morning Call* tiruan) menuju *live KPI dashboard*.
-- **Jalur B — Produksi Nyata Finance RI:** Menggunakan **WhatsApp Business Cloud API + WhatsApp Flows** (diizinkan bagi institusi Finance, `E12`) yang terhubung ke **Custom Compliant AI Orchestrator** di infrastruktur PT Sinarmas Sekuritas.
+## 5.2 Pemetaan Komponen untuk Industri Sekuritas
 
-## 5.2 Pemetaan Komponen Ekosistem Sekuritas (Anti-Halusinasi & Non-PII)
-
-| Komponen Template Umum | Implementasi Spesifik SIMinvest | Fungsi & Mekanisme Keamanan |
+| Komponen Sistem | Penerapan pada SIMinvest | Aturan Keamanan dan Kepatuhan |
 |---|---|---|
-| **CRM & Webhook** | Core Onboarding & *Ticketing* SIMinvest | Mengirim *event* anonim (`kyc_stalled`, `kyc_rejected` + kode error, `rdn_active`, `first_trade`); tanpa memuat foto KTP/NIK. |
-| **Katalog Produk** | Referensi Produk Pemula (`SimGoal`, RDPU Rp10rb, indeks LQ45) | Menyediakan fakta harga referensi internal (bukan *real-time market feed* BEI berlisensi khusus) untuk **Opsi C**. |
-| ***Payment Gateway*** | **Bukan pembayaran di chat** → *Deep-Link* *Top-Up* RDN | Dana efek wajib masuk ke **RDN atas nama nasabah sendiri**; eksekusi order & PIN tetap di aplikasi SIMinvest. |
-| **Basis Pengetahuan (RAG)** | **`SimInvest Lab` + SOP KYC + `Morning Call` Resmi** | Mengunci jawaban LLM hanya pada dokumen resmi berversi dan bertanggal untuk menekan halusinasi (*grounded generation*). |
-| **State DB Minimal** | Entitas `journey`, `event` (`dedupe_key`), `action` | Menyimpan `wa_hash`, kode error, pilihan bank, `ab_arm`, & `opt_in`; **0 penyimpanan dokumen/nomor ID mentah** (Appendix D). |
+| CRM dan Event Webhook | Sistem pendaftaran e-KYC, status RDN, dan tiket CS SIMinvest | Hanya mengirim sinyal status anonim (kyc_stalled, kyc_rejected + kode error, rdn_active, first_trade) memakai wa_hash, tanpa NIK atau foto KTP. |
+| Referensi Produk Pemula | Data SimGoal, reksa dana pasar uang Rp10.000, indeks LQ45/IDX30 | Memakai kisaran harga referensi internal untuk Opsi C, tanpa melanggar lisensi distribusi data real-time bursa. |
+| Penyetoran Dana | Bukan pembayaran di chat, melainkan tautan langsung top-up RDN | Aturan pasar modal mewajibkan dana disetor ke RDN atas nama nasabah sendiri. Tautan membawa penanda atribusi UTM. |
+| Basis Pengetahuan (RAG) | Materi resmi SimInvest Lab, SOP KYC, dan Morning Call bertanggal | Jawaban AI dikunci pada dokumen resmi bertanggal untuk mencegah halusinasi dan salah kirim file seperti pada tes SiMona 28 Des. |
+| State Database Minimal | SQLite (MVP) atau PostgreSQL (produksi): tabel journey, event, action | Menyimpan kunci unik dedupe_key (cegah pesan ganda), batas 1 pesan per jendela, dan aturan berhenti otomatis (ERD di Appendix D). |
 
-## 5.3 Lima Pagar Kepatuhan Terintegrasi
+## 5.3 Lima Gerbang Keamanan dan Kepatuhan Regulasi
 
-1. **Meta WhatsApp Business Policy (`[Fakta-V]` `E11`):** Melarang berbagi nomor kartu, rekening, atau ID pribadi di chat → ditegakkan oleh filter **DLP regex** otomatis yang memblokir input 16 digit NIK/gambar ID sebelum masuk ke LLM.
-2. **POJK No. 8 Tahun 2023 (`[Eksternal-Snippet]` `E25`):** Verifikasi e-KYC Dukcapil & tata kelola pihak ketiga tetap dikelola penuh di sistem e-KYC resmi SIMinvest (*routing-only WA*).
-3. **UU Pasar Modal 8/1995 & POJK 5/POJK.04/2019 (`E17`):** Larangan nasihat jual-beli efek tanpa izin → AI dilarang merekomendasikan saham secara mandiri; **Opsi A** (*Morning Call*) berstatus *compliance-gated*.
-4. **POJK No. 22 Tahun 2023 (`E17`):** Transparansi risiko sistem algoritmik & larangan klaim pasti untung → *Anti-FOMO Guardrail* (tanpa *Top Gainers* mentah) + disclaimer otomatis.
-5. **UU No. 27 Tahun 2022 — UU PDP (`E29`):** Persetujuan *opt-in* eksplisit, perintah **`STOP`** (*opt-out* instan), minimalisasi data, dan larangan menyimpan PII pada log model pihak ketiga.
+Setiap sinyal dan pesan masuk melewati lima pemeriksaan berurutan sebelum balasan dikirim ke pengguna (diagram alur ada di Appendix D):
+
+1. **Gerbang 1 (Izin dan Anti-Scam, UU PDP No. 27/2022 Pasal 9, 20 ayat 1 sampai 2a, 21, dan 40, E29).** Mengecek status izin aktif, menampilkan Kode Sesi #4829, membatasi maksimal 1 pesan proaktif per jendela pemicu, dan memproses perintah STOP di luar model AI agar berhenti seketika (jauh di bawah batas hukum 3x24 jam).
+2. **Gerbang 2 (Filter DLP Zero-PII, WhatsApp Business Policy, [Fakta-V] E11).** Mendeteksi pola 16 digit NIK, nomor rekening/kartu, serta lampiran foto identitas sebelum menyentuh model AI (0 byte tersimpan di log) lalu mengarahkan pengguna lewat tautan langsung ke aplikasi.
+3. **Gerbang 3 (Aturan Efek dan Anti-FOMO, UU PM 8/1995, POJK 5/2019 dan 22/2023, E17).** Menolak permintaan rekomendasi saham mandiri dan daftar saham naik harian, melarang penebakan profil risiko dari akun pasif, dan mewajibkan disclaimer OJK pada ringkasan Morning Call bertanggal.
+4. **Gerbang 4 (Tata Kelola e-KYC dan Anti-Halusinasi, POJK No. 8/2023 Pasal 21 ayat 2 dan Pasal 22, E25).** Validasi KTP dan biometrik Dukcapil tetap 100% di sistem resmi SIMinvest. Jika skor kecocokan jawaban terhadap dokumen resmi rendah, AI berhenti menjawab dan mengalihkan ke panduan atau CS.
+5. **Gerbang 5 (Eskalasi Manusia dan SLA).** Pada gagal perbaikan 2 kali atau lebih, rekening dormant, antrean di atas 3 hari bursa, atau permintaan langsung pengguna, bot berhenti dan mengirim tiket ringkasan non-pribadi plus tombol telepon suara WhatsApp CS gratis.
 
 <!-- PAGE_BREAK -->
 
-# 6. Seamless Go-To-Market (GTM) & Customer Journey
+# 6. Go-To-Market (GTM) & Customer Journey
 
-**Strategi GTM memanfaatkan WhatsApp sebagai *main channel* konversi dan Instagram/Facebook sebagai *supporting channel* akuisisi (`E21`), lalu meluncur bertahap dari validasi MVP hingga skala penuh.**
+Strategi peluncuran memakai WhatsApp sebagai kanal utama konversi, sementara Instagram dan Facebook menjadi kanal pendukung untuk menjaring minat awal (E21). Peluncuran dibuat bertahap mulai dari titik kebocoran yang paling dekat dengan transaksi.
 
-## 6.1 Pemetaan 6 Tahap *Customer Engagement Loop*
+## 6.1 Pemetaan 6 Tahap Customer Engagement Loop
 
-| Tahap Loop | Kanal | Aksi `SIMinvest Buddy` | Aksi Pengguna | KPI Tahap |
-|---|---|---|---|---|
-| **1. Awareness** | IG / FB Ads → **CTWA** | Iklan edukasi modal Rp10rb memicu chat resmi (buka jendela gratis 72 jam bila dibalas `<24 jam`, `E13`) | Mengklik iklan & kirim pesan awal | *Click-to-Chat Rate* |
-| **2. Discovery** | WhatsApp | Jawab keraguan legalitas OJK & modal kecil dari RAG `SimInvest Lab` | Klik *deep-link* instal & daftar | *App Install / Start-KYC Rate* |
-| **3. Consideration** | App → WhatsApp | *Trust Handshake* `#4829`; pulihkan `kyc_stalled` & `25%` gagal data via *deep-link* | Unggah ulang dokumen di app | *KYC Completion & Recovery Rate* |
-| **4. Purchase** | WhatsApp **Flows** → App | Triage `41%` pasif: panduan bank + **Opsi C** (`SimGoal` Rp10rb vs 1 lot LQ45) | *Top-up* RDN & transaksi ke-1 | *Approved-to-1st-Tx Rate* |
-| **5. Post-Purchase** | WhatsApp + **WA Voice Call** | Konfirmasi order, edukasi siklus `T+2`, & **Voice Call CS** bila terkendala | Memantau portofolio / kontak CS | *Support Resolution Rate* |
-| **6. Re-Engagement** | WhatsApp *(Opt-in)* | *Payday Snooze* 1×, DCA **`SimPlan`**, anti-*dormant* >90 hari, & **`Morning Call`** (*compliance-gated*) | Kembali bertransaksi berkala | *Repeat Tx / Opt-Out Rate* |
+| Tahap Loop | Kanal | Aksi SIMinvest Buddy | Target Kebocoran / KPI Tahap |
+|---|---|---|---|
+| 1. Awareness | Iklan IG/FB (CTWA) dan tombol di aplikasi | Iklan edukasi modal Rp10.000 dan tombol "Bantu Daftar via WA" (membuka jendela gratis 72 jam jika dibalas kurang dari 24 jam, E13) | Menangkap pengguna berniat tinggi (Click-to-Chat Rate) |
+| 2. Discovery | WhatsApp (SiMona) | Menjawab keraguan legalitas OJK dan beda saham vs reksa dana dari materi SimInvest Lab | Mengurangi bingung awal (Start-KYC Rate) |
+| 3. Consideration | Aplikasi ke WhatsApp | Kode Sesi #4829 dan pemulihan pendaftar macet atau 25% gagal data lewat tautan langsung | Menekan gagal KYC (KYC Recovery Rate) |
+| 4. Purchase | WhatsApp Flows ke Aplikasi | Memilah hambatan 41% akun pasif, memberi panduan bank, dan opsi belajar SimGoal Rp10.000 | Menekan akun pasif (Approved-to-1st-Tx Rate) |
+| 5. Post-Purchase | WhatsApp dan WA Voice Call | Konfirmasi order, penjelasan singkat T+2, dan 1-Tap WA Voice Call CS jika ada kendala | Menjaga rasa aman transaksi pertama (Resolution Rate) |
+| 6. Re-Engagement | WhatsApp (dengan izin) | Pengingat tanggal gajian 1 kali, rencana rutin SimPlan, cegah RDN dormant >90 hari, dan Morning Call (setelah izin legal) | Transaksi berulang dan tingkat berhenti (Opt-Out < 3%) |
 
-## 6.2 Strategi Adopsi Ganda & Peta Jalan Implementasi (*Phased Rollout*)
+## 6.2 Urutan 4 Kohort Adopsi dan Peta Jalan Implementasi
 
-**Dua Jalur Adopsi:**
-- **Akuisisi Baru (*CTWA Pre-Qualifier*):** Mengarahkan sebagian kampanye IG/FB Meta Ads langsung ke WhatsApp untuk menyaring niat sebelum instal—menghemat biaya kirim pesan sekaligus menyentuh kebocoran hulu (`100 → 9`).
-- **Pemulihan Basis Data (*Win-Back*):** Mengirim *Utility Template* bertahap (khusus pengguna yang telah memberi *opt-in*) kepada antrean `KYC_REJECTED` (*fixable*) dan `APPROVED_NO_DEPOSIT`.
+Peluncuran membagi pengguna ke dalam empat kelompok prioritas. **Kohort 1 (25% gagal KYC yang bisa diperbaiki)** dan **Kohort 2 (41% akun aktif belum transaksi)** dikerjakan duluan karena biaya iklannya sudah keluar. Baru setelah itu masuk ke **Kohort 3 (berhenti sebelum KYC lewat tombol "Bantu Daftar via WA")** dan **Kohort 4 (akuisisi baru lewat iklan CTWA)**. Semua pengiriman pesan memakai izin eksplisit, batas maksimal 1 pesan proaktif per jendela waktu (H+1, H+24, H+72 jam), berhenti otomatis begitu transaksi pertama selesai atau saat pengguna mengetik STOP, dan memakai penanda UTM per tahap agar hasil bisa dihitung terpisah dari konversi organik.
 
-**Peta Jalan Implementasi (Pasca-Hackathon):**
-
-| Fase & Estimasi | Aktivitas Utama | Kriteria Lanjut (*Stage Gate*) |
+| Tahap dan Gelombang | Fokus Kohort dan Pekerjaan Pemasaran serta Teknis | Syarat Lanjut ke Tahap Berikutnya |
 |---|---|---|
-| **Fase 1: MVP & Compliance** *(Bulan 1)* | Susun RAG resmi `SimInvest Lab`, bangun *Cloud API + Flows + DLP* pada sandbox, *sign-off* Legal/Compliance atas templat & `Morning Call`. | Audit keamanan `PII = 0` & persetujuan Legal/OJK internal. |
-| **Fase 2: Pilot A/B Test** *(Bulan 2–3)* | Uji coba 10–20% kohort baru ber-*opt-in* (50% Kontrol Non-AI vs 50% `SIMinvest Buddy`) selama 30 hari penuh. | `Δ` konversi menutup biaya variabel & *block rate* aman. |
-| **Fase 3: Full Production** *(Bulan 4+)* | Integrasi *webhook* penuh CRM SIMinvest, *1-tap WA Voice Call CS*, & orkestrasi `SimPlan`/anti-*dormant* lintas segmen. | Volume instalasi melewati titik impas biaya tetap (Hal. 8). |
+| Tahap 0: Phase 3 Hackathon (28 sampai 29 Jan 2027) | Hubungkan dummy app SIMinvest dan 5 gerbang pengaman (DLP, OJK, RAG mini, SQLite non-PII) ke API MBA dan WA uji 1ENGAGE beserta dasbor metrik. | Demo 4 skenario (Nadia, Raka, blokir NIK, Voice Call CS) berjalan lancar dengan 0 kebocoran PII. |
+| Fase 1: Fondasi dan Audit Kepatuhan (Bulan 1) | Siapkan Jalur B (Cloud API dan Flows) di infrastruktur SIMinvest, cek konfigurasi nomor SiMona (E07), rapikan materi SimInvest Lab, dan daftarkan template Utility. | 0 kebocoran PII dan 0 rekomendasi saham dari 50 skenario uji pancingan, ditambah persetujuan tertulis tim Legal. |
+| Fase 2: Gelombang 1, Pilot Pemulihan dan Aktivasi (Bulan 2 sampai 3) | Jalankan Pilot A/B Test 30 hari pada Kohort 1 dan 2 (10% sampai 20% kohort baru berizin, dibagi 50:50 kontrol vs AI) dengan dedupe_key dan aturan berhenti otomatis. | Waktu respon di bawah 3 detik, ketersediaan minimal 99,5%, PII = 0, tingkat blokir di bawah 3%, dan kenaikan konversi menutup biaya variabel. |
+| Fase 3: Gelombang 2 dan 3, Skala Penuh (Bulan 4 ke atas) | Buka Kohort 3 (tombol pra-KYC), Kohort 4 (iklan CTWA), Profil 3 (Maya), migrasi ke PostgreSQL, integrasi penuh WA Voice Call CS, dan laporan mingguan tim Growth/CS. | Volume instalasi bulanan melewati titik impas biaya tetap (Bab 7.2) dan selisih pencatatan atribusi di bawah 2%. |
 
 <!-- PAGE_BREAK -->
 
 # 7. Business Impact (KPIs)
 
-## 7.1 Audit Penyebut, Plafon Aritmetika & Rumus CAC Terkoreksi
+## 7.1 Audit Penyebut, Batas Atas Hitung, dan Rumus CAC
 
-Evaluasi dampak bisnis (`E21`: menaikkan *revenue* atau menekan *cost* brand) wajib memakai penyebut yang presisi—bukan asumsi persentase sembarangan. Dari kohort **`100` instalasi iklan (`Rp500.000`)** pada `P01 h.15` (`[Brief]` + audit `E10`):
-- **Populasi *eligible* nyata = `5,75` orang** (`2` macet KYC + `1,75` gagal data *fixable* + `2` disetujui pasif bulat).
-- **Plafon maksimum teoritis (`Δ_max`)** dengan asumsi rasio lanjutan baseline (`5/7` disetujui, `3/5` transaksi): `2×(5/7)×(3/5) + 1,75×(3/5) + 2` = **`3,907` tambahan transaksi** (CAC iklan minimum `Rp72.390`).
-- **Rumus CAC efektif (satuan konsisten):** $\text{CAC}' = \frac{\text{Rp500.000} + C_{\text{int}}}{3 + \Delta}$ — intervensi **layak secara biaya akuisisi** apabila biaya per tambahan transactor lebih murah dari CAC iklan saat ini ($\frac{C_{\text{int}}}{\Delta} < \text{Rp166.667}$).
+Agar tidak salah mengklaim penurunan biaya akuisisi, perhitungan memakai penyebut pasti dari kohort **100 instalasi iklan (Rp500.000)** pada P01 h.15 ([Brief], E10, tersinkronisasi dengan file Excel reports/siminvest_cac_sensitivity_model.xlsx):
 
-## 7.2 Sensitivitas Kohort 100 Instalasi & Titik Impas Biaya Tetap
+- **Jumlah pengguna sasaran adalah 5,75 orang**, terdiri dari 2,00 orang macet KYC, 1,75 orang gagal data yang bisa diperbaiki (25% x 7), dan 2,00 orang disetujui namun pasif (63,9% dari 9 pendaftar KYC).
+- **Batas atas hitung teoritis (Δ_max)** jika rasio lolos lanjutan mengikuti baseline (5/7 disetujui dan 3/5 transaksi) adalah 2 x (5/7) x (3/5) + 1,75 x (3/5) + 2 = **3,9071 tambahan transaksi** (CAC iklan paling rendah Rp72.389).
+- **Rumus CAC efektif:** `CAC' = (Rp500.000 + C_int) / (3 + Δ)`. Solusi ini layak secara biaya akuisisi bila biaya per tambahan transactor lebih murah dari CAC sekarang, yaitu `C_int / Δ < Rp166.667`.
 
-| Skenario (`Δ` / 100 install)* | Total Transactor | CAC Iklan Saja | Penurunan CAC vs Baseline | Plafon Maks `C_int` / 100 install | Biaya Pesan WA** (incl. PPN 11%) |
+## 7.2 Sensitivitas Kohort 100 Instalasi dan Titik Impas Biaya Tetap
+
+| Skenario Tambahan Transaksi (Δ / 100 install) | Total Tx | CAC Iklan Saja | CAC Lengkap (+ WA & LLM) | Turun CAC Iklan | Batas Maks C_int / 100 |
 |---|---:|---:|---:|---:|---:|
-| Low / BR3 (`0,00`) | 3,00 | Rp166.667 | 0,0% | Rp0 | Rp4.553 – Rp14.969 |
-| Konservatif (`+0,50`) | 3,50 | Rp142.857 | **-14,3%** | **Rp83.333** | Rp4.553 – Rp14.969 |
-| Moderat (`+1,00`) | 4,00 | Rp125.000 | **-25,0%** | **Rp166.667** | Rp4.553 – Rp14.969 |
-| Optimis (`+1,50` — 38% plafon) | 4,50 | Rp111.111 | **-33,3%** | **Rp250.000** | Rp4.553 – Rp14.969 |
-| Plafon Teoritis (`+3,91`) | 6,91 | Rp72.390 | -56,6% | Rp651.190 | Rp4.553 – Rp14.969 |
+| Tanpa efek / BR3 (0,00) | 3,00 | Rp166.667 | Rp170.390 | 0,0% | Rp0 |
+| Konservatif (+0,50) | 3,50 | Rp142.857 | Rp146.049 | -14,3% | Rp83.333 |
+| Moderat (+1,00) | 4,00 | Rp125.000 | Rp127.792 | -25,0% | Rp166.667 |
+| Optimis (+1,50, 38% plafon) | 4,50 | Rp111.111 | Rp113.593 | -33,3% | Rp250.000 |
+| Batas Atas Teoritis (+3,91) | 6,91 | Rp72.389 | Rp74.006 | -56,6% | Rp651.190 |
 
-*\*Seluruh baris adalah **analisis sensitivitas `[Simulasi]`**, bukan prediksi hasil. \*\*Tarif indikatif `[Eksternal-Snippet]` `E13` (cek visual tabel Meta Pricing sebelum PDF final): `5,75` orang × 2 Utility (`Rp356,65 × 1,11`) = **Rp4.553** hingga 4 Marketing (`Rp586,33 × 1,11`) = **Rp14.969**; **Rp0** di jendela 72 jam CTWA (token LLM terpisah).*
+*Catatan simulasi: Semua baris di atas adalah uji sensitivitas [Simulasi], bukan ramalan hasil. Asumsi konservatif Excel (CTWA = 0%, tarif indikatif +62 [Eksternal-Snippet] E13 untuk dicek ulang di halaman Meta Pricing sebelum ekspor PDF): tiap orang sasaran memakai 2 pesan Utility (2 x Rp395,88) + 1 Marketing (Rp650,83) + LLM (Rp500) = Rp1.943, atau Rp11.170 per 100 instalasi. Biaya pesan WA murni tanpa LLM berkisar Rp4.553 sampai Rp14.969 (dan Rp0 pada jendela CTWA 72 jam).*
 
-**Wawasan Utama (Amortisasi Biaya Tetap):** Karena biaya pesan WA sangat kecil dibanding plafon `C_int`, penentu titik impas sesungguhnya adalah **biaya tetap bulanan (`C_fixed`: BSP, cloud, amortisasi integrasi & CS)** dibagi volume instalasi bulanan. Dalam model dinamis `siminvest_cac_sensitivity_model.xlsx` (ilustrasi `C_fixed` Rp30 juta/bln & biaya variabel WA+LLM `Rp1.551`/eligible `[Simulasi]`):
-- Pada `Δ = +0,50`: impas nilai akuisisi tercapai sekitar **±40.300 instalasi/bulan**.
-- Pada `Δ = +1,00`: impas nilai akuisisi tercapai sekitar **±19.000 instalasi/bulan**.
-- Pada `Δ = +1,50`: impas nilai akuisisi tercapai sekitar **±12.400 instalasi/bulan**.
+**Titik impas biaya tetap bulanan (C_fixed).** Karena biaya pesan WA sangat kecil (0,9% sampai 3,0% dari belanja iklan), faktor penentu impas sebenarnya adalah biaya tetap bulanan. Dengan ilustrasi **C_fixed Rp30.000.000 per bulan** ([Simulasi - Input Brand]: BSP dan cloud Rp15 juta, amortisasi integrasi dan legal 12 bulan Rp10 juta, tambahan eskalasi CS Rp5 juta), titik impas volume instalasi bulanan adalah sebagai berikut (matriks surplus/defisit bulanan ada di Appendix D):
 
-*Batas klaim jujur:* Proposal ini **tidak mengklaim laba bersih/ROI tunai** sebelum brand mengonfirmasi tiga input internal: (1) komisi bersih per investor aktif 90 hari, (2) tingkat kanibalisasi (pendaftar yang tetap transaksi tanpa chat), dan (3) volume instalasi bulanan aktual.
+| Skenario (Δ / 100 install) | Nilai Akuisisi / 100 | Biaya Var. / 100 | Kontribusi Bersih / 100 | Minimal Instalasi / Bulan (Impas) |
+|---|---:|---:|---:|---:|
+| Konservatif (+0,50) | Rp83.333 | Rp11.170 | Rp72.163 | 41.572 instalasi/bulan |
+| Moderat (+1,00) | Rp166.667 | Rp11.170 | Rp155.497 | 19.293 instalasi/bulan |
+| Optimis (+1,50) | Rp250.000 | Rp11.170 | Rp238.830 | 12.561 instalasi/bulan |
+
+**Batas klaim yang jujur.** Proposal ini tidak mengklaim laba bersih atau ROI tunai sebelum PT Sinarmas Sekuritas mengonfirmasi tiga angka internal: (1) komisi bersih per investor aktif 90 hari, (2) porsi pengguna yang sebenarnya tetap bertransaksi tanpa chat WA (kanibalisasi), dan (3) volume instalasi bulanan aktual.
 
 <!-- PAGE_BREAK -->
 
-## 7.3 Kamus KPI, Desain Pilot RCT A/B 30 Hari & Matriks Risiko
+## 7.3 Kamus KPI, Desain Pilot A/B Test 30 Hari, dan Matriks Risiko
 
-Evaluasi terkontrol **30 hari** mengacak pengguna ber-*opt-in* (50/50): **Kontrol (template WA statis + *deep-link*)** vs **Uji (`SIMinvest Buddy`)** untuk menguji **`H1–H4`** (Appendix B.5: alasan KYC spesifik, triage adaptif, rasa aman, & *delta* AI).
+Perbandingan sebelum dan sesudah secara mentah mudah bias oleh naik turunnya pasar saham. Karena itu, evaluasi dilakukan lewat **Pilot A/B Test acak selama 30 hari** pada 10% sampai 20% pendaftar baru yang memberi izin (diacak 50:50 memakai hash journey_id). Kelompok kontrol mendapat notifikasi eksisting ditambah template WA Utility statis biasa, sedangkan kelompok uji mendapat alur penuh SIMinvest Buddy. Cara ini menguji langsung hipotesis H1 sampai H4 dan aturan BR3 (Appendix B.4).
 
-| Kategori | KPI / Guardrail | Formula / Denominator Unik | Jendela | Kriteria Sukses / *Stop-Loss* |
+| Kategori | Ukuran KPI / Batas Henti | Rumus / Penyebut Unik | Jendela | Syarat Sukses / Stop-Loss |
 |---|---|---|---|---|
-| **Primary 1** | *Bad-Data KYC Recovery Rate* | Resubmit disetujui ÷ Total `kyc_rejected` (*fixable*) | 14 hari | Uji > Kontrol (tutup biaya tambahan) |
-| **Primary 2** | *First-Trade Activation Rate* | Transaksi ke-1 ÷ Total akun `rdn_active` baru | 30 hari | Uji > Kontrol secara signifikan |
-| **Secondary** | *Effective CAC* & *Time to 1st Tx* | $(\text{Rp500rb}+C_{\text{int}}) \div (3+\Delta)$ & rata-rata hari | 30 hari | $C_{\text{int}}/\Delta < \text{Rp166.667}$ |
-| **Guardrail 1** | Kebocoran PII tersimpan di chat/log | Insiden NIK/KTP/rekening tersimpan | Real-time | **WAJIB = `0`** *(>0 langsung pause)* |
-| **Guardrail 2** | Pelanggaran saran saham / klaim pasti | Audit sampel acak 50 chat/minggu | Mingguan | **WAJIB = `0`** *(rollback prompt)* |
-| **Guardrail 3** | *Opt-Out (`STOP`) / Block Rate* | Blokir/lapor spam ÷ User unik dijangkau | 30 hari | **Stop bila ≥3%** atau skor kualitas turun |
+| Utama 1 | Bad-Data KYC Recovery Rate | Resubmit disetujui dibagi total kyc_rejected (fixable) | 14 hari | Kelompok uji > kontrol (menutup biaya variabel) |
+| Utama 2 | First-Trade Activation Rate | Akun transaksi ke-1 dibagi total akun rdn_active baru | 30 hari | Kelompok uji > kontrol secara signifikan |
+| Pendukung | Effective CAC dan Time to 1st Tx | (Rp500rb + C_int) / (3 + Δ) dan rata-rata hari | 30 hari | C_int / Δ < Rp166.667 |
+| Batas Henti 1 dan 2 | Kebocoran PII dan Saran Saham OJK | Jumlah NIK/KTP tersimpan dan audit 50 chat/minggu | Real-time / Mgg | Wajib 0 (jika > 0, hentikan/rollback langsung) |
+| Batas Henti 3 | Opt-Out (STOP) / Block Rate | Blokir atau lapor spam dibagi pengguna unik dijangkau | 30 hari | Hentikan jika >= 3% atau skor kualitas nomor turun |
 
-**Matriks Risiko & Mitigasi Utama:**
+**Matriks Risiko Gabungan dan Mitigasi:**
 
-| Kategori | Risiko Utama | Mitigasi Terpasang |
+| Jenis Risiko | Masalah Utama dan Tanda Peringatan | Penanganan yang Dipasang |
 |---|---|---|
-| **Teknis** | Latensi/downtime API atau *webhook* ganda | `dedupe_key` idempoten, *fallback* ke *in-app*, & eskalasi CS otomatis |
-| **Adopsi** | Kelelahan pesan (*spam fatigue*) / trauma penipuan | Kode Sesi `#4829`, *Payday Snooze* 1×, & `STOP` instan (`UU PDP`) |
-| **Regulasi** | Blokir vertikal Finance / halusinasi saran efek | Arsitektur *Dual-Path*, RAG terkunci, DLP anti-PII, & *Anti-FOMO Guardrail* |
-| **Bisnis** | Mayoritas 41% pasif ternyata *promo hunter* / tanpa dana | Pilot RCT mengukur retensi transaksi ke-2 (bukan sekadar Rp10rb sekali) |
+| Teknis | Pembatasan Finance di native MBA, webhook ganda, atau selisih atribusi > 5% | Arsitektur dua jalur (Cloud API + Flows), dedupe_key unik, penanda UTM per tahap, dan circuit breaker < 5 detik. |
+| Adopsi | Kelelahan pesan, curiga penipuan, atau antrean CS menumpuk di jam sibuk | Kode Sesi #4829, batas 1 pesan per jendela, tunda gajian 1 kali, STOP instan, dan ringkasan tiket + WA Voice Call. |
+| Regulasi | Salah kirim formulir KTP (seperti tes SiMona 28 Des) atau pancingan saham FOMO | Filter DLP pra-AI (0 byte PII), RAG terkunci pada materi bertanggal, Anti-FOMO, dan audit acak 50 chat/minggu. |
+| Bisnis | Mayoritas 41% pasif hanya pemburu promo, kanibalisasi, AI = statis (BR3), atau volume < impas | Ukur retensi transaksi ke-2 (H+60/90), hitung selisih bersih (Uji - Kontrol), pangkas ke template statis jika AI tidak unggul, dan mulai dari pilot hemat biaya. |
 
-## 7.4 Kesimpulan & Langkah Eksekusi (*Call to Action*)
+## 7.4 Kesimpulan dan Tiga Langkah Lanjut
 
-`SIMinvest Buddy` menawarkan cara paling efisien untuk menutup kebocoran CAC Rp166.667 SIMinvest: memanfaatkan fitur pemula yang sudah dimiliki brand (`Rp10.000`, `SimGoal`, `SimInvest Lab`), menjemput pengguna di luar aplikasi melalui WhatsApp tanpa menduplikasi layanan *in-app*, serta menjaga kepatuhan penuh Meta, OJK, dan UU PDP.
+SIMinvest tidak perlu membangun fitur investasi baru untuk menekan CAC dari Rp166.667. Asetnya sudah ada di dalam aplikasi (modal Rp10.000, SimGoal, SimInvest Lab, Morning Call) dan di luar aplikasi (WhatsApp resmi SiMona 0887 5050 700). Tugas SIMinvest Buddy adalah menyambungkan keduanya secara aman bagi 5,75 pendaftar berniat tinggi per 100 instalasi, dengan biaya pesan WA yang hanya Rp4.553 sampai Rp14.969 dibandingkan potensi penurunan CAC Rp23.810 sampai Rp55.556 per transactor ([Simulasi]).
 
-**3 Langkah Konkret yang Direkomendasikan kepada Manajemen SIMinvest:**
-1. **Validasi Input & Kepatuhan (Minggu 1–2):** Konfirmasi volume instalasi bulanan, kode penolakan KYC, status agen AI pada nomor SiMona (`E07`), serta *sign-off* tim Legal atas skrip `Morning Call` dan alur *Cloud API + Flows*.
-2. **Eksekusi Demo MVP pada Phase 3 Hackathon Day (28–29 Jan 2027):** Hubungkan *dummy app* SIMinvest, *webhook* event, filter DLP, dan *dashboard* metrik ke API MBA/WA yang disediakan 1ENGAGE (`E23`).
-3. **Peluncuran Pilot RCT 30 Hari (Pasca-Hackathon):** Aktifkan uji coba terbatas 10–20% kohort ber-*opt-in* dengan pemantauan harian tiga *stop-loss guardrail* sebelum skala penuh.
+**Tiga langkah konkret yang kami ajukan ke manajemen SIMinvest:**
+1. **Validasi data internal dan persetujuan Legal (Minggu 1 sampai 2).** Mengonfirmasi volume instalasi bulanan aktual, daftar kode penolakan KYC terbanyak, status agen AI pada nomor SiMona (E07), serta izin tim Legal atas template pesan, ringkasan Morning Call, dan jalur Cloud API + Flows.
+2. **Demo MVP pada Phase 3 Hackathon Day (28 sampai 29 Januari 2027).** Menghubungkan dummy app SIMinvest, webhook simulasi, 5 gerbang keamanan, WhatsApp Flows Rp10.000, dan dasbor KPI ke API MBA/WA dari 1ENGAGE (E23).
+3. **Peluncuran Pilot A/B Test 30 hari (pasca-hackathon).** Menguji pada 10% sampai 20% kohort baru yang memberi izin dengan pemantauan harian tiga batas henti keamanan sebelum diputuskan naik ke skala penuh.
 
 <!-- PAGE_BREAK -->
 
-# 8. Appendix *(Di Luar Batas 8–10 Halaman Isi)*
+# 8. Appendix (Di Luar Batas 8 sampai 10 Halaman Isi)
 
-## Appendix A — Daftar Pustaka & Status Sumber *(PIC Verifikasi: Orang 5)*
+## Appendix A. Daftar Pustaka dan Status Sumber
 
-| ID | Sumber / Referensi | Status | Catatan Verifikasi |
+| ID | Sumber / Referensi | Status | Poin yang Diverifikasi |
 |---|---|---|---|
-| `P01` | Panitia 1ENGAGE × Meta, *Kick-Off Deck Martech Hackathon 2026* (25 hlm., h.3–25) | `[Brief]` | Sumber primer internal kompetisi |
-| `E11` | WhatsApp for Business, *Business Policy*, `https://whatsappbusiness.com/policy/` | `[Fakta-V]` | Kutipan verbatim larangan PII (akses 25 Des 2026) |
-| `E06–E07` | Meta for Developers, *Meta Business Agent Overview*, `https://developers.facebook.com/documentation/meta-business-agent/overview` | `[Fakta-V]` | Pengecualian Finance & batas 1 agen AI/nomor (akses 15 Des 2026) |
-| `E12–E13` | Meta for Developers, *WhatsApp Flows* & *Pricing*, `https://developers.facebook.com/documentation/business-messaging/whatsapp/flows` & `.../pricing/` | `[Fakta-V URL]` | Cek visual rate card IDR sebelum PDF final |
-| `E15` | PT Sinarmas Sekuritas, *SimInvest*, `https://siminvest.id/` | `[Fakta-V]` | Fitur Rp10rb, `SimGoal`, `SimCash`, `Morning Call`, `0887 5050 700` (25 Des 2026) |
-| `E16` | KSEI (*Statistik Pasar Modal 2025/2026*), OJK–BPS (*SNLIK 2024*), APJII (*Penetrasi Internet*) | `[Eksternal-Snippet]` | Cantumkan PDF siaran pers resmi saat finalisasi |
-| `E17, E25` | UU Pasar Modal No. 8/1995; POJK No. 5/POJK.04/2019; POJK No. 22/2023; POJK No. 8/2023 (APU-PPT & e-KYC) | `[Eksternal-Snippet]` | Cek nomor ayat di PDF JDIH OJK |
-| `E29` | UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) | `[Eksternal]` | Verifikasi pasal spesifik sebelum kutipan verbatim |
-| `E26` | WhatsApp Business, *Bank Mandiri Customer Story* (37% konversi, +56% respons verifikasi) | `[Eksternal-Snippet]` | Benchmark eksternal; cari URL artikel penuh |
-| `E19–E24, E28` | Klarifikasi resmi panitia (grup Admission 16–25 Des 2026) & Catch Up Meeting Tim DC4C (17 Des 2026) | `[Brief]` | Termasuk rekaman YouTube `qoyQVbIXThk` & `DaB6yg1c94M` |
+| P01 | Panitia 1ENGAGE x Meta, Kick-Off Deck Martech Hackathon 2026 (25 hlm., h.3 sampai 25) | [Brief] | Funnel SIMinvest 100 ke 3, CAC Rp166.667, struktur 8 bagian (h.24), dan rubrik (h.25). |
+| E06-E07 | Meta for Developers, Meta Business Agent Overview (developers.facebook.com/documentation/meta-business-agent/overview) | [Fakta-V] | Pengecualian vertikal Finance dan batas 1 agen AI per nomor WA (akses 15 Des 2026). |
+| E11 | WhatsApp for Business, Business Policy (whatsappbusiness.com/policy/) | [Fakta-V] | Larangan berbagi nomor kartu, rekening, dan ID pribadi (KTP/NPWP) di chat WA (25 Des 2026). |
+| E12 | Meta for Developers, WhatsApp Flows (developers.facebook.com/documentation/business-messaging/whatsapp/flows) | [Fakta-V URL] | Jalur formulir interaktif multi-layar pada Cloud API Finance. |
+| E13 | Meta for Developers, WhatsApp Business Platform Pricing (developers.facebook.com/documentation/business-messaging/whatsapp/pricing/) | [Eksternal-Snippet] | Tarif indikatif +62: Utility/Auth Rp356,65 (Rp395,88 incl. PPN), Marketing Rp586,33 (Rp650,83 incl. PPN), CTWA 72 jam gratis (cek visual rate card sebelum submit). |
+| E14-E15 | PT Sinarmas Sekuritas (siminvest.id) dan peringatan resmi grup WA palsu | [Fakta-V] | Modal Rp10.000, SimGoal, SimCash, SimPlan, Morning Call, SimInvest Lab, SiMona 0887 5050 700, hotline (021) 150 555 (25 Des 2026). |
+| E16 | KSEI (Statistik Pasar Modal 2025 sampai 2026), OJK-BPS (SNLIK 2024 dan 2025), APJII (Penetrasi Internet 2025 sampai 2026) | [Eksternal-Snippet] | KSEI: 20,34 jt SID (2025) ke 35,78 jt SID (Des 2026), 52% sampai 55,25% usia <=30 th; SNLIK 2025: 66,46% vs 80,51% (2024: 65,43% vs 75,02%); APJII 2026: 235,26 jt (81,72%). |
+| E17 | UU Pasar Modal No. 8/1995 (jo. UU P2SK), POJK No. 5/POJK.04/2019, POJK No. 22 Tahun 2023 | [Eksternal-Snippet] | Larangan saran jual-beli efek tanpa izin, larangan janji untung pasti, dan transparansi risiko digital. |
+| E25 | POJK No. 8 Tahun 2023 (APU-PPT dan PPPSPM di SJK), Pasal 21 ayat (2) dan Pasal 22 | [Eksternal-Snippet] | Tiga mekanisme e-KYC terhubung Dukcapil; pihak ketiga wajib PKS tertulis berizin OJK dan kepemilikan data penuh oleh PJK. |
+| E26 | WhatsApp Business, Bank Mandiri Customer Story (whatsappbusiness.com) | [Eksternal-Snippet] | 37% total konversi, +56% respon notifikasi verifikasi, +42% pendapatan bunga bersih (benchmark perbankan RI). |
+| E29 | UU No. 27 Tahun 2022 (UU PDP), Pasal 9, 20 ayat (1) sampai (2a), 21, dan 40 | [Eksternal-Snippet] | Wajib persetujuan eksplisit (Ps. 20), transparansi (Ps. 21), hak tarik persetujuan (Ps. 9), dan batas henti maks. 3x24 jam (Ps. 40). |
+| E19-E24, E28 | Klarifikasi resmi panitia (grup Admission 16 sampai 25 Des 2026) dan Catch Up Meeting Tim DC4C (17 Des 2026) | [Brief] | Sekitar 70 tim/use case, kuota 4 tim/use case, format makalah, Dual-Path MBA, dan WA Voice Call CS. |
 
-## Appendix B — Template Log Riset Lapangan Tim DC4C (Tanpa PII) *(PIC: Orang 3 & Orang 4)*
+## Appendix B. Dokumentasi Riset Lapangan Tim DC4C (0 PII) dan Profil UX
 
-*Lengkapi dari `reports/03-FIELD-KIT-TIM-SIMINVEST.md` sebelum ekspor PDF final (**Orang 3**: audit app, 50 ulasan, survei & wawancara `R01–R05`; **Orang 4**: tes live WA SiMona). Dilarang mencantumkan nama, nomor HP, email, atau tangkapan layar tanpa sensor.*
+### B.1 Uji Langsung WhatsApp Resmi SiMona (+628875050700, 28 Des 2026, 14.09 sampai 14.10 WIB)
+1. **Sapaan awal (14.09 WIB).** Bot membalas menu statis berisi 10 pertanyaan yang paling sering ditanyakan ke SiMona (tombol "Pilih salah satu") dengan batas tutup otomatis 3 menit.
+2. **Pertanyaan bebas gagal KYC (14.09 WIB, "kenapa verifikasi KTP saya gagal terus yaa").** Bot tidak memahami pertanyaan dan mengulang menu pembuka yang sama persis pada 14.10 WIB, tanpa alasan penolakan maupun tautan perbaikan.
+3. **Pertanyaan keaslian kanal (14.10 WIB, "Apakah nomor ini resmi dari SIMInvest").** Bot keliru membalas dengan file Form_Perubahan_Data_Individu.pdf beserta instruksi mengisi Nama, Kode Nasabah, Alamat KTP, dan No. KTP dengan tinta hitam (3 tangkapan layar tersensor 0 PII terlampir).
 
-- **B.1 Audit Aplikasi SIMinvest & 3 Tes Live WA SiMona (`0887 5050 700`):** `[TEMPEL HASIL: jumlah layar registrasi/e-KYC, visibilitas SimGoal Rp10rb, waktu balas & isi balasan SiMona untuk 3 prompt]`
-- **B.2 Koding 50 Ulasan Bintang 1–3 Terbaru:** `K1_EKYC_GAGAL: __% | K2_RDN_LAMA_BANK: __% | K3_LOGIN_BUG_LAG: __% | K4_BINGUNG_TRANSAKSI: __% | K5_CS_TRUST_LAIN: __%` *(catat tanggal ambil & bias sampel keluhan).*
-- **B.3 Mini-Survei Google Form 5 Pertanyaan (`n = __`):** `[RINGKAS PROPORSI JAWABAN & METODE SAMPLING]`
-- **B.4 Log Wawancara Netral (`R01–R05`):** `[ID | Tanggal | Profil/Tahap | Peristiwa | Kutipan Inti | Implikasi Desain — termasuk temuan kontra]`
+### B.2 Koding 50 Ulasan Bintang 1 sampai 3 Google Play Store SIMinvest (9 Mei sampai 24 Des 2026, Rating Umum 4,62 dari 21.080 Ulasan)
 
-### B.5 Pemetaan Nilai UX, 3 Skenario Profil & Hipotesis Uji (`H1–H4`) — Integrasi Orang 3
+| Kode dan Kategori Keluhan | Jumlah (n) | Proporsi | Contoh Temuan Nyata (Anonim, Tanpa Username) |
+|---|---:|---:|---|
+| K1 (e-KYC dan Verifikasi Identitas) | 9 | 18% | "Gagal foto KTP dengan muka saya sekarang", "selalu gagal di VerMuk", "menunggu verifikasi hingga 37 hari belum selesai". |
+| K2 (RDN, Top-Up, Penarikan, dan Rekening) | 11 | 22% | "Top-up RDN lama (15 menit sampai 1 jam)", "ganti rekening penarikan harus kirim surat/materai". |
+| K3 (Akses, Login, PIN, dan Performa App) | 11 | 22% | "Tiba-tiba tidak bisa login, PIN/password salah", "sering maintenance, portofolio terlihat kosong bikin khawatir". |
+| K4 (Transaksi dan Fitur Investasi) | 6 | 12% | "Belum bisa pesan e-IPO di aplikasi", "tidak ada fitur realized gain/loss atau persentase keuntungan". |
+| K5 (CS, Keamanan, dan Lainnya) | 13 | 26% | "Klik hapus akun langsung terhapus tanpa verifikasi tambahan", "reward undang teman tidak masuk", permintaan dark mode. |
+| Total | 50 | 100% | 40% keluhan (K1+K2) ada pada e-KYC dan RDN. Catatan bias: hanya mewakili pengguna yang mengeluh, bukan seluruh nasabah. |
 
-**Tabel 3 Kelompok Pengguna & Skenario Profil:**
+### B.3 Keterbatasan Riset dan Validasi Lanjutan
+Bukti primer pada fase ini terdiri atas koding 50 ulasan bintang 1 sampai 3 terbaru dan uji langsung WA SiMona (0887 5050 700). Wawancara langsung pengguna (R01 sampai R05) dan pengujian skala lebih luas dijadwalkan pada Pilot A/B Test 30 hari untuk memverifikasi hipotesis H1 sampai H4.
 
-| Kelompok / Profil | Latar Belakang & Tujuan | Hambatan Utama | Fokus Solusi | Prioritas |
+### B.4 Pemetaan 3 Profil Pengguna dan Hipotesis Uji (H1 sampai H4)
+
+| Profil Pengguna | Latar Belakang dan Tujuan | Hambatan Utama | Fokus Penanganan | Prioritas |
 |---|---|---|---|---|
-| **Profil 1 — Tertahan/Gagal KYC** | Pemula pertama kali membuka akun; ingin verifikasi selesai. | Alasan penolakan kurang jelas, bingung perbaikan, ragu kanal luar app. | *KYC Rescue* + *deep-link* aman ke layar perbaikan. | **MVP** |
-| **Profil 2 — Approved Belum Transaksi** | Akun baru disetujui; ingin mulai investasi pertama dengan aman. | Bingung *top-up* RDN, takut rugi/bingung produk, belum siap dana. | *First-Transaction Guidance* (triage 3 cabang + `SimGoal` Rp10rb). | **MVP** |
-| **Profil 3 — Butuh Bantuan Lanjutan** | Investor yang sudah pernah transaksi & memantau portofolio. | Status transaksi belum jelas, kendala teknis, info fitur lanjutan. | Bantuan pasca-transaksi + eskalasi cepat ke CS. | Tahap Lanjutan |
+| Profil 1: Nadia (Tertahan / Gagal KYC) | Pemula pertama kali membuka akun, ingin verifikasi cepat selesai. | Alasan penolakan tidak jelas, bingung cara perbaikan, ragu kanal luar app. | Penjelasan kode error dan tautan langsung ke layar perbaikan. | MVP |
+| Profil 2: Raka (Approved Belum Transaksi) | Akun baru aktif, ingin mulai belajar aman Rp10.000 sampai Rp100.000. | Bingung top-up RDN, takut rugi, bingung produk, belum siap dana. | WhatsApp Flows 3 cabang kendala, panduan bank, SimGoal Rp10.000. | MVP |
+| Profil 3: Maya (Butuh Bantuan Lanjutan) | Investor yang sudah pernah transaksi dan memantau portofolio. | Status transaksi/T+2 belum jelas, kendala teknis, info fitur lanjutan. | Bantuan pasca-transaksi dan pengalihan cepat ke CS (Voice Call). | Lanjutan |
 
-**Tabel Validasi Nilai Pengguna (`SIMinvest Buddy`):**
-
-| Kebutuhan Pengguna | Nilai `SIMinvest Buddy` | Cara Menguji Nilai |
-|---|---|---|
-| *"Saya tidak tahu alasan KYC gagal."* | Kode alasan spesifik, panduan koreksi, & *deep-link* ke aplikasi. | Apakah alasan & langkah perbaikan mudah dipahami? |
-| *"Akun disetujui, belum tahu mulai dari mana."* | Triage singkat: bingung RDN, risiko/produk, atau belum siap dana. | Apakah bantuan relevan dan tidak menekan? |
-| *"Saya ragu pesan WhatsApp ini resmi."* | Identitas resmi, Kode Sesi `#4829`, anti-scam reminder, & tautan resmi. | Apakah pengguna paham cara memverifikasi kanal? |
-| *"Masalah saya tidak selesai oleh bot."* | *Handover* ke CS dengan ringkasan konteks non-PII + *WA Voice Call*. | Apakah mudah minta manusia tanpa ulang cerita? |
-
-**Hipotesis Uji (`H1`–`H4`, diuji lewat `FR6` & Pilot RCT 30 Hari):**
-- **`H1`:** Panduan KYC dengan alasan spesifik lebih mudah diikuti dibanding notifikasi umum.
-- **`H2`:** Triage *approved-no-first-transaction* memberi bantuan lebih relevan dibanding pengingat seragam.
-- **`H3`:** Identitas kanal resmi, larangan berbagi data sensitif, dan *handover* manusia meningkatkan kejelasan serta rasa aman.
-- **`H4`:** Template statis mungkin cukup untuk masalah sederhana; nilai tambah AI harus dibuktikan pada percakapan bercabang.
+**Hipotesis yang diuji pada Pilot A/B Test 30 Hari:**
+- **H1:** Panduan perbaikan KYC dengan alasan spesifik lebih mudah diikuti dibandingkan notifikasi penolakan umum.
+- **H2:** Pemilahan kendala pada akun disetujui memberi bantuan lebih tepat guna dibandingkan pengingat transaksi seragam.
+- **H3:** Identitas resmi SiMona (0887 5050 700), Kode Sesi #4829, larangan PII, dan kemudahan telepon CS meningkatkan rasa aman.
+- **H4:** Template statis bisa jadi cukup untuk kendala tunggal sederhana, sehingga nilai tambah AI harus terbukti pada kasus khusus bercabang.
 
 <!-- PAGE_BREAK -->
 
-## Appendix C — Mockup Lengkap 4 Skenario Percakapan WA & *WhatsApp Flow*
+## Appendix C. Simulasi 4 Skenario Percakapan WA dan Checklist UX
 
-*(Rujukan penuh tersedia di `reports/02-PAKET2-BLUEPRINT-SOLUSI-SKRIP-DAN-DAMPAK.md` §3. Data fiktif ilustratif, tanpa PII asli.)*
+*Semua contoh berikut memakai data fiktif tanpa PII asli. Rincian dialog lengkap ada di reports/02-PAKET2-BLUEPRINT-SOLUSI-SKRIP-DAN-DAMPAK.md.*
 
-1. **Skenario 1 — *Trust Handshake* `#4829`, Pemulihan KYC (`ERR_KTP_GLARE` + `ERR_BANK_NAME_MISMATCH`), *Edge Case*, & DLP Anti-NIK:**  
-   - Utility Template mencocokkan `#4829` + pengingat anti-scam → User tanya *"nama rekening disingkat & mahasiswa tanpa NPWP"* → AI menjawab kontekstual (NPWP opsional mahasiswa; cek nama lengkap m-banking; tips foto KTP di kertas putih) → User coba kirim 16 digit NIK → **DLP memblokir instan & tidak menyimpan** → tombol **`[Buka Layar Perbaikan SIMinvest]`** → update antrean KSEI 1–3 hari kerja bursa.
-2. **Skenario 2 — Aktivasi Pertama Rp10.000 (`WhatsApp Flow` 2 Layar + Opsi C + *Anti-FOMO* + Opsi A):**  
-   - Layar 1 `flow_first_trade_triage`: pilih hambatan (bingung *top-up* / takut rugi / belum ada dana) + dropdown bank (`BCA/Mandiri/BRI/BNI/Sinarmas/BSI`). Layar 2: nominal belajar (`Rp10rb/Rp50rb/Rp100rb`).  
-   - Cabang *Takut Rugi + BCA + Rp50rb*: panduan *top-up* m-BCA (tanpa nomor RDN di chat) + **Opsi C** (`SimGoal` mulai Rp10rb vs 1 lot `LQ45/IDX30`) → user minta *"saham yang naik tinggi hari ini"* → **tolak halus (*Anti-FOMO* & POJK 5/2019, 22/2023)** → tawarkan ringkasan **`Morning Call` resmi bertanggal + disclaimer** (*compliance-gated*) + *deep-link* ke `Stock Picks` / `SimGoal`.
-3. **Skenario 3 — *Consented Payday Snooze* & Perintah `STOP`:**  
-   - Pilih *"Belum ada dana dingin"* → *date-picker* tanggal gajian → 0 pesan sampai tanggal pilihan. Ketik `STOP` → pencabutan `opt_in` instan (`UU PDP`).
-4. **Skenario 4 — *Smart Human Handoff* & 1-Tap WA Voice Call CS Bebas Pulsa:**  
-   - Gagal validasi ≥2× atau `ERR_BANK_DORMANT` → stop otomasi → kirim ringkasan tiket non-PII ke agen CS SiMona → tampil tombol **`[📞 Telepon WA CS Gratis Tanpa Pulsa]`** & **`[💬 Live Chat Agen]`** (jam kerja bursa).
+1. **Skenario 1 (Kode Sesi #4829, Perbaikan KYC, Kasus Khusus, dan Blokir NIK).** Pesan template mencocokkan Kode Sesi #4829 dan memberi peringatan anti-penipuan. Pengguna bertanya soal nama rekening disingkat dan status mahasiswa tanpa NPWP. Bot menjawab bahwa NPWP opsional bagi mahasiswa, menyarankan cek ejaan nama lengkap di mobile banking, dan memberi tips foto KTP di atas kertas putih. Saat pengguna mengetik 16 digit NIK, filter DLP langsung memblokir dan tidak menyimpannya (0 byte), lalu memberi tombol "Buka Layar Perbaikan SIMinvest" (estimasi antrean KSEI 1 sampai 3 hari bursa).
+2. **Skenario 2 (Aktivasi Transaksi Pertama Rp10.000 via WhatsApp Flows).** Layar 1 menanyakan hambatan utama (bingung top-up, takut rugi, atau belum ada dana) dan bank yang dipakai (BCA, Mandiri, BRI, BNI, Sinarmas, BSI). Layar 2 menanyakan nominal belajar (Rp10.000, Rp50.000, atau Rp100.000). Pada cabang Takut Rugi + BCA + Rp50.000, bot mengirim langkah transfer m-BCA (tanpa nomor RDN di chat) dan Opsi C (SimGoal mulai Rp10.000 melawan 1 lot LQ45/IDX30). Saat pengguna meminta saham yang naik tinggi hari ini, bot menolak sopan sesuai POJK 5/2019 dan 22/2023, lalu menawarkan Opsi A berupa ringkasan Morning Call resmi bertanggal dengan disclaimer OJK.
+3. **Skenario 3 (Tunda Pengingat Tanggal Gajian dan Perintah STOP).** Pada pilihan belum ada dana dingin, pengguna memilih tanggal gajian sendiri agar diingatkan satu kali saja. Jika pengguna mengetik STOP, izin komunikasi dicabut seketika sesuai UU PDP.
+4. **Skenario 4 (Pengalihan ke Petugas dan 1-Tap WA Voice Call CS Gratis).** Jika perbaikan gagal 2 kali atau rekening berstatus dormant, bot berhenti, mengirim ringkasan tiket non-pribadi ke petugas CS SiMona, dan menampilkan tombol "Telepon WA CS Gratis Tanpa Pulsa" serta "Live Chat Agen" sesuai jam kerja bursa.
 
-## Appendix D — Skema State Non-PII & Ringkasan Model Keuangan Excel
+**Checklist evaluasi UX prototipe:** (1) alasan dan langkah bebas jargon; (2) cara cek keaslian kanal lewat Kode Sesi #4829 mudah dipahami; (3) tombol kendali (Belum sekarang, tunda gajian, STOP, hubungi CS) terlihat jelas; (4) input NIK dan foto identitas selalu diblokir di chat; (5) tidak ada ajakan beli saham sepihak.
 
-**Skema Database Minimal (Tanpa Dokumen Identitas / Teks Mentah Sensitif):**
-- **`journey`:** `journey_id` (UUID), `wa_hash` (SHA-256), `session_code_hash`, `stage`, `last_error_code`, `preferred_bank`, `ab_arm` (`control`/`ai`), `opt_in_status`, `payday_reminder_date`, `fail_count`, `updated_at`.
-- **`event`:** `event_id`, `journey_id`, `kind`, `dedupe_key` (unik), `at`.
-- **`action`:** `action_id`, `journey_id`, `type` (`deeplink_kyc`, `deeplink_topup`, `deeplink_simgoal`, `handoff_voice`), `status`, `external_ref`, `created_at`.
+## Appendix D. Diagram Arsitektur, ERD State DB Zero-PII, dan Model Excel
 
-**Workbook Pendukung Berumus Dinamis:** `reports/siminvest_cac_sensitivity_model.xlsx` (3 tab: `Inputs_Assumptions`, `Cohort_100_Sensitivity`, `Monthly_Scale_Pilot`). Rumus inti:
-- Populasi *eligible* per 100 instalasi = `(9-7) + (0,25×7) + (5-3)` = **`5,75`**.
-- Plafon `Δ_max` = `2×(5/7)×(3/5) + 1,75×(3/5) + 2` = **`3,9071`**.
-- Titik impas instalasi/bulan = `C_fixed ÷ ((Δ × Rp166.667) - (5,75 × C_var)) × 100`.
+### D.1 Diagram Arsitektur Dual-Path, 5 Gerbang Keamanan, ERD Zero-PII, dan Mockup WhatsApp Flows
+*Keempat diagram visual (Arsitektur Dual-Path, Alur 5 Gerbang Keamanan, ERD State Database Zero-PII, dan Mockup WhatsApp Flows 2 Layar) terlampir pada bagian ini.*
+
+| Entitas DB Minimal | Kolom Kunci dan Tipe | Batas Sistem dan Aturan Zero-PII |
+|---|---|---|
+| journey (Master Sesi) | journey_id (PK, UUID), wa_hash (UQ, SHA-256), session_code_hash, entry_source, stage, last_error_code, preferred_bank, kyc_declared_risk_tier, ab_arm, opt_in_status, nudge_count_window, payday_date, fail_count, updated_at | entry_source (INAPP_OPTIN, CTA_BANTU_DAFTAR, CTWA_ADS), nudge_count_window <= 1, ab_arm (control atau ai_buddy). Dilarang menyimpan nama KTP, NIK, NPWP, nomor RDN utuh, foto KTP, atau PIN. |
+| event (1 : N) | event_id (PK), journey_id (FK), kind, dedupe_key (UQ), at (ISO-8601) | Kunci unik dedupe_key menjamin idempotency dan mencegah pengiriman webhook ganda. |
+| action (1 : N) | action_id (PK), journey_id (FK), type, utm_stage_tag, status, external_ref, created_at | Mencatat klik tautan langsung beserta penanda UTM untuk tim Growth dan nomor tiket CS non-pribadi (handoff_voice). |
+
+### D.2 Ringkasan Model Keuangan Excel (reports/siminvest_cac_sensitivity_model.xlsx)
+- **Asumsi Inputs_Assumptions (CTWA = 0% konservatif):** 2 pesan Utility (2 x Rp395,88) + 1 Marketing (Rp650,83) = Rp1.443, ditambah LLM Rp500 menjadi Rp1.943 per orang sasaran (Rp11.170 per 100 instalasi). Biaya tetap C_fixed = Rp30.000.000 per bulan (BSP/cloud Rp15 juta, amortisasi integrasi/legal Rp10 juta, CS Rp5 juta).
+- **Matriks Surplus dan Defisit Nilai Akuisisi Bersih Bulanan (Monthly_Scale_Pilot, [Simulasi]):**
+
+| Volume Instalasi / Bln | Sasaran / Bln | Total Biaya (Var. + C_fixed) | Net Value (Δ = +0,50) | Net Value (Δ = +1,00) | Net Value (Δ = +1,50) |
+|---:|---:|---:|---:|---:|---:|
+| 10.000 | 575 | Rp31.116.989 | -Rp22.783.656 | -Rp14.450.322 | -Rp6.116.989 |
+| 25.000 | 1.438 | Rp32.792.472 | -Rp11.959.139 | +Rp8.874.195 | +Rp29.707.528 |
+| 50.000 | 2.875 | Rp35.584.944 | +Rp6.081.722 | +Rp47.748.389 | +Rp89.415.056 |
+| 100.000 | 5.750 | Rp41.169.888 | +Rp42.163.445 | +Rp125.496.778 | +Rp208.830.112 |
+| 250.000 | 14.375 | Rp57.924.721 | +Rp150.408.612 | +Rp358.741.945 | +Rp567.075.279 |
